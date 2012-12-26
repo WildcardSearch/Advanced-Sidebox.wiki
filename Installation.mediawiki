@@ -1,0 +1,8 @@
+#Copy all the files from MentionMe to you forum's root folder
+#Install & Activate in Admin CP
+#Configure settings
+#Add at least one box for display
+
+==1.5==
+
+If upgrading from 1.0, simply uninstall in ACP, overwrite existing files and then reinstall the plugin in ACP.
