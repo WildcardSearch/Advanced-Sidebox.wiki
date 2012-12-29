@@ -71,7 +71,7 @@ function example_box_build_template(&$box_types)
 	if($box_types['{$example}'])
 	{
 		// then eval your variable and it will show up :)
-		eval("\$example = \"" . "Hello world" . "\";");
+		eval("\$example = \\"" . "Hello world" . "\\";");
 	}
 }
 
