@@ -70,16 +70,8 @@ function example_box_build_template(&$box_types)
 	*/
 	if($box_types['{$example}'])
 	{
-		/*
-		 * using a string requires that you flip the script and use single quotes, or just use double quotes and double-escape them.
-		 */
-		$template = '<table border=\"0\" cellspacing=\"{$theme[\'borderwidth\']}\" cellpadding=\"{$theme[\'tablespace\']}\" class=\"tborder\"><tr><td class=\"thead\"><strong>Hello World</strong></td></tr><tr><td class=\"trow1\">{$hello_world}</td></tr></table><br />';
-		
-		// set any variables in your template (or string as in this case) here just before the eval
-		$hello_world = "Hello world";
-		
 		// then eval your variable and it will show up :)
-		eval("\$example = \"" . $template . "\";");
+		eval("\$example = \"" . "Hello world" . "\";");
 	}
 }
 
