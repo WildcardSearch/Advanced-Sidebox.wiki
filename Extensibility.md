@@ -55,11 +55,11 @@ function example_box_types(&$box_types)
 
 if(defined("ADV_SIDEBOX"))
 {
-	$plugins->add_hook("adv_sidebox_output_end", "example_box_build_template");
+	$plugins->add_hook("adv_sidebox_output_end", "example_build_template");
 }
 
 // this function is called when it is time to display your box
-function example_box_build_template(&$box_types)
+function example_build_template(&$box_types)
 {
 	// don't forget to declare your variable! will not work without this
 	global $example;
