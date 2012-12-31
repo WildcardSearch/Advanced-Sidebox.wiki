@@ -18,4 +18,4 @@ Specific instructions will be given for each version.
 
 Overwrite the existing files. No installation changes have been made so a full re-install isn't necessary.
 
-**note for developers** extensibility has been improved in this version. See the [https://github.com/WildcardSearch/Advanced-Sidebox/wiki/Extensibility extensibility wiki page]
+'''note for developers''' extensibility has been improved in this version. See the [https://github.com/WildcardSearch/Advanced-Sidebox/wiki/Extensibility extensibility wiki page]
