@@ -1,29 +1,28 @@
 An important part of this project for me is extensibility.
 
-## Ways To Integrate
+==Ways To Integrate==
 
 There are multiple ways to extend Advanced Sidebox. If you feel that there is a better way, or that a hook is needed, feel free to start an issue or fork this repository. I will happily add a hook for someone if I can see the need.
 
 As you read these methods, it will start to get a little redundant, but in the spirit of being thorough I will list them all just the same.
 
-### Modules
+===Modules===
 
 Modules work very similar to plugins with the exception that there aren't separate 'activation' and 'install' functions. Simple modules are automatically active when the files are copied and all criteria are met; complex modules require installation first.
 
-#### Simple Modules
+====Simple Modules====
 
 For a module to be accepted by Advanced Sidebox as a **Simple** add-on, it must meet these criteria:
 
-1. The files must be placed in `inc/plugins/adv_sidebox/modules/module_name`, replacing `module_name` with your template variable base. For instance, if I wanted to make a box called *New Movie Trailers*, my template variable might be called `movie_trailers`. So the module name would be `movie_trailers` and the template variable would be `{$movie_trailers}` . . .
-
-2. A file must exist in this directory name `adv_sidebox_module.php` **and**
-3. This file must be a valid PHP file **and**
-4. This file must contain two functions: `module_name_asb_info` and `module_name_asb_build_template` **and**
-5. There must **not** be a function named `module_name_asb_is_installed` or it will be assumed to require installation.
+#The files must be placed in `inc/plugins/adv_sidebox/modules/module_name`, replacing `module_name` with your template variable base. For instance, if I wanted to make a box called *New Movie Trailers*, my template variable might be called `movie_trailers`. So the module name would be `movie_trailers` and the template variable would be `{$movie_trailers}` . . .
+#A file must exist in this directory name `adv_sidebox_module.php` **and**
+#This file must be a valid PHP file **and**
+#This file must contain two functions: `module_name_asb_info` and `module_name_asb_build_template` **and**
+#There must **not** be a function named `module_name_asb_is_installed` or it will be assumed to require installation.
 
 If everything is in order, Advanced Sidebox will attempt to load this add-on.
 
-##### The Info
+====The Info
 
 In the `_asb_info` function you will need to name and optionally describe your sidebox and define its type.
 
@@ -47,7 +46,7 @@ But what if a developer wanted to create a sidebox that re-sized images in tande
 
 When creating a stereo box, your template variable will be 'split' into two channels: `module_name_l` and `module_name_r` and your `_asb_build_template` routine will need to eval those variables if the `stereo` option is set to true.
 
-##### Mono Boxes
+=====Mono Boxes=====
 
 The info function only allows the admin to see your box type and use it. You still need to tell it what to display. (Keep in mind that we are still using the `example` base-name from the previous example).
 
@@ -68,7 +67,7 @@ function example_asb_build_template()
 }
 ```
 
-##### Stereo
+=====Stereo=====
 
 For a stereo box, use this modified version: **note:** the info would need to reflect that this is stereo box for this code to work.
 
@@ -93,25 +92,25 @@ function example_asb_build_template()
 }
 ```
 
-#### Complex Modules
+====Complex Modules====
 
 'Complex' may be a little bit of a stretch, but these modules don't auto-activate which means they make some sort of changes (settings, templates, etc.) that are required for them to work. Any module containing an `_asb_is_installed` function is considered a complex module.
 
 If the `_asb_is_installed` function exists, but no `_asb_install` function is found then the module will **not** be installed.
 
-##### Install Check
+=====Install Check=====
 
 `_asb_is_installed` uses the same methods of a MyBB plugin to check for the changes your plugin makes. Return true if installed, false if not.
 
-##### Install
+=====Install=====
 
 There are no certain rules for this function other than being named appropriately: `module_name_asb_install`. Install your module's settings, templates, style sheets, etc here.
 
-##### Uninstall
+=====Uninstall=====
 
 Same as above, must be named correctly: `module_name_asb_uninstall` and clean up after your module!
 
-#### Plugins
+=====Plugins=====
 
 There are only two steps to this method.
 
@@ -144,7 +143,7 @@ function example_build_asb_template(&$box_types)
 
 That plugin (with an info function) will display a custom sidebox, albeit a very sparse box.
 
-#### Things To Check
+====Things To Check====
 
 Use this code to make sure Advanced Sidebox is active.
 
