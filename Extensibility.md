@@ -124,7 +124,7 @@ There are only two steps to this method.
 function example_box_types(&$box_types)
 {
 	// just add your template variable to the $box_types array
-	$box_types['{$example}'] = 'Example';
+	$box_types['example'] = 'Example';
 }
 ```
 
