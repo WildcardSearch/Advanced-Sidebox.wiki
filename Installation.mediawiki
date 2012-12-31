@@ -1,8 +1,23 @@
-#Copy all the files from MentionMe to you forum's root folder
-#Install & Activate in Admin CP
-#Configure settings
-#Add at least one box for display
+1. Copy all the files to the root directory of your forum. The directories are already structured for you.
+1. Install & Activate **Advanced Sidebox** in ACP
+1. Configure the settings for the plugin
+1. Add at least one sidebox
 
-==1.5==
+##Removal
 
-If upgrading from 1.0, simply uninstall in ACP, overwrite existing files and then reinstall the plugin in ACP.
+1. Uninstall in ACP
+1. Remove all files:
+
+inc/languages/adv_sidebox.lang.php
+inc/plugins/adv_sidebox.php
+inc/plugins/adv_sidebox <-- delete entire directory
+
+## Upgrade
+
+Specific instructions will be given for each version.
+
+### 1.0 -> 1.1
+
+Overwrite the existing files. No installation changes have been made so a full re-install isn't necessary.
+
+**note for developers** extensibility has been improved in this version. See the [extensibility wiki page](https://github.com/WildcardSearch/Advanced-Sidebox/wiki/Extensibility)
