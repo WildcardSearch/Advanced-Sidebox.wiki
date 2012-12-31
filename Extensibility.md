@@ -59,12 +59,12 @@ function example_build_template()
 	// don't forget to declare your variable! will not work without this
 	global $example;
 	
-	$template = '<table border=\"0\" cellspacing=\"{$theme[\'borderwidth\']}\" cellpadding=\"{$theme[\'tablespace\']}\" class=\"tborder\"><tr><td class=\"thead\"><strong>Hello World Mono</strong></td></tr><tr><td class=\"trow1\">{$hello_world}</td></tr></table><br />';
+	$template = '<table border=\\"0\" cellspacing=\\"{$theme[\\'borderwidth\\']}\\" cellpadding=\\"{$theme[\\'tablespace\\']}\" class=\\"tborder\\"><tr><td class=\\"thead\\"><strong>Hello World Mono</strong></td></tr><tr><td class=\"trow1\\">{$hello_world}</td></tr></table><br />';
 	
 	// set any variables in your template (or string as in this case) here just before the eval
 	$hello_world = "Same from either side.";
 	
-	eval("\$example = \"" . $template . "\";");
+	eval("\\$example = \\"" . $template . "\\";");
 }
 ```
 
@@ -78,18 +78,18 @@ function example_build_template()
 	// don't forget to declare your variables! will not work without this
 	global $example_l, $example_r, $theme;
 	
-	$template = '<table border=\"0\" cellspacing=\"{$theme[\'borderwidth\']}\" cellpadding=\"{$theme[\'tablespace\']}\" class=\"tborder\"><tr><td class=\"thead\"><strong>Hello World Stereo</strong></td></tr><tr><td class=\"trow1\">{$hello_world}</td></tr></table><br />';
+	$template = '<table border=\\"0\\" cellspacing=\\"{$theme[\\'borderwidth\\']}\\" cellpadding=\\"{$theme[\\'tablespace\\']}\\" class=\\"tborder\\"><tr><td class=\\"thead\\"><strong>Hello World Stereo</strong></td></tr><tr><td class=\\"trow1\\">{$hello_world}</td></tr></table><br />';
 	
 	// set any variables in your template (or string as in this case) here just before the eval
 	$hello_world = "Different content on the left";
 	
 	// then eval your variable and it will show up :)
-	eval("\$example_l = \"" . $template . "\";");
+	eval("\\$example_l = \\"" . $template . "\\";");
 	
 	// set any variables in your template (or string as in this case) here just before the eval
 	$hello_world = "Different content on the right";
 	
-	eval("\$example_r = \"" . $template . "\";");
+	eval("\\$example_r = \\"" . $template . "\\";");
 }
 ```
 
@@ -138,7 +138,7 @@ function example_build_template(&$box_types)
 	global $example;
 	
 	// then eval your variable and it will show up :)
-	eval("\$example = \\"" . "Hello world" . "\\";");
+	eval("\\$example = \\"" . "Hello world" . "\\";");
 }
 ```
 
