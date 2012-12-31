@@ -18,7 +18,7 @@ Admin may deactivate sideboxes for specific theme(s) and users can individually 
 
 In the original plugin there was much wasted execution. For example, if the admin set Show On Index to 'No', as the user browses the forum every visit to index.php will still execute all the template building code borrowed from portal.php. Many checks are now made to prevent execution of code unnecessarily. If there are no boxes added, settings are off for the script, the user has disabled sideboxes or the theme currently being used is on the list to EXCLUDE then none of the portal.php code will be processed.
 
-My [forum](http://www.rantcentralforums.com/index.php) has used this plugin for over a year, although it has been in various stages of development at different times and I don't always use the latest version. It seems stable and has shown only small issues that I have tried to fix as I've noticed.
+My [http://www.rantcentralforums.com/index.php forum] has used this plugin for over a year, although it has been in various stages of development at different times and I don't always use the latest version. It seems stable and has shown only small issues that I have tried to fix as I've noticed.
 
 ==Resources==
 
