@@ -6,7 +6,7 @@ The plugin builds from the original Nayar sidebox but with quite a change in int
 
 ## Features
 
-![Sidebox Mangement Window](http://i1100.photobucket.com/albums/g406/whiterhymer/ss_ACP_6_zpsced78153.gif)
+![Sidebox Mangement Window](http://i1100.photobucket.com/albums/g406/whiterhymer/ss_ACP_2_zps254c6381.gif)
 
 The Who's Online Box originally featured a list of online members name links, but has been changed to avatar links. To control their display, two new settings were added in ACP. One to control how many avatars to display per row and another to manage the maximum amount of rows. Functionality is installed to automatically size the avatars based up these variables and the width of the sidebox. If the maximum number of images is reached, the last will be replaced by a 'See all . . .' image linking to WOL. Users who have been marked as invisible will be shown to staff with a red border.
 
