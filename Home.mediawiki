@@ -22,6 +22,8 @@ My [forum](http://www.rantcentralforums.com/index.php) has used this plugin for 
 
 ==Resources==
 
+[https://github.com/WildcardSearch/Advanced-Sidebox/wiki/Installation Installation]
+
 Learn about extending Advanced Sideboxes here: [https://github.com/WildcardSearch/Advanced-Sidebox/wiki/Extensibility Extensibility]
 
 ===Support===
