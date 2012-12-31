@@ -1,6 +1,6 @@
 #Copy all the files to the root directory of your forum. The directories are already structured for you.
-#Install & Activate **Advanced Sidebox** in ACP and configure the settings for the plugin.
-#You must add **at least one sidebox** for anything to display on your forum at all.
+#Install & Activate '''Advanced Sidebox''' in ACP and configure the settings for the plugin.
+#You must add '''at least one sidebox''' for anything to display on your forum at all.
 
 ==Removal==
 
