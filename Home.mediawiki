@@ -1,4 +1,4 @@
-This plugin is meant to make adding, editing and managing forum sideboxes much easier. It is even [extensible](https://github.com/WildcardSearch/Advanced-Sidebox/wiki/Extensibility) so that other plugins can add a new box type for admin to choose from and developers can create single file modules that automatically integrate (without using hooks).
+This plugin is meant to make adding, editing and managing forum sideboxes much easier. It is even [https://github.com/WildcardSearch/Advanced-Sidebox/wiki/Extensibility extensible] so that other plugins can add a new box type for admin to choose from and developers can create single file modules that automatically integrate (without using hooks).
 
 ==History==
 
