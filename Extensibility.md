@@ -95,7 +95,7 @@ function example_asb_build_template()
 
 #### Complex Modules
 
-'Complex' may be a little bit of a stretch, but these modules don't auto-activate which means they make some sort of changes (settings, templates, etc.) that are required for them to work. Any module containing an `_is_installed` function is considered a complex module.
+'Complex' may be a little bit of a stretch, but these modules don't auto-activate which means they make some sort of changes (settings, templates, etc.) that are required for them to work. Any module containing an `_asb_is_installed` function is considered a complex module.
 
 If the `_asb_is_installed` function exists, but no `_asb_install` function is found then the module will **not** be installed.
 
