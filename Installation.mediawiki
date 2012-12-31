@@ -1,16 +1,8 @@
-1. Copy all the files to the root directory of your forum. The directories are already structured for you.
+Copy all the files to the root directory of your forum. The directories are already structured for you. Install & Activate **Advanced Sidebox** in ACP and configure the settings for the plugin. You must add **at least one sidebox** for anything to display on your forum at all.
 
-2. Install & Activate **Advanced Sidebox** in ACP
+## Removal
 
-3. Configure the settings for the plugin
-
-4. Add at least one sidebox
-
-##Removal
-
-1. Uninstall in ACP
-
-2. Remove all files:
+Uninstall in ACP and remove all files.
 
 inc/languages/adv_sidebox.lang.php
 inc/plugins/adv_sidebox.php
