@@ -25,7 +25,7 @@ If everything is in order, Advanced Sidebox will attempt to load this add-on.
 
 ##### The Info
 
-In the _info function you will need to name and optionally describe your sidebox and define its type.
+In the `_asb_info` function you will need to name and optionally describe your sidebox and define its type.
 
 ```php
 function example_asb_info()
