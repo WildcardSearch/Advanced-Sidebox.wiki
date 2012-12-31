@@ -1,4 +1,4 @@
-This plugin is meant to make adding, editing and managing forum sideboxes much easier.
+This plugin is meant to make adding, editing and managing forum sideboxes much easier. It is even [extensible](https://github.com/WildcardSearch/Advanced-Sidebox/wiki/Extensibility) so that other plugins can add a new box type for admin to choose from and developers can create single file modules that automatically integrate (without using hooks).
 
 ## History
 
@@ -12,7 +12,7 @@ The Who's Online Box originally featured a list of online members name links, bu
 
 ![WOL Avatar List On Left](http://i1100.photobucket.com/albums/g406/whiterhymer/ss_index_left_zpsdf69fd22.gif)
 
-The latest threads box now uses [font=Courier]gotounread[/font] jump link arrows [img]http://www.rantcentralforums.com/images/jump.gif[/img] and allows longer, two-line titles.
+The latest threads box now uses `gotounread` jump link arrows ![Go to the first unread post](http://www.rantcentralforums.com/images/jump.gif) and allows longer, two-line titles.
 
 Admin may deactivate sideboxes for specific theme(s) and users can individually disable sideboxes as well.
 
@@ -21,6 +21,8 @@ In the original plugin there was much wasted execution. For example, if the admi
 My [forum](http://www.rantcentralforums.com/index.php) has used this plugin for over a year, although it has been in various stages of development at different times and I don't always use the latest version. It seems stable and has shown only small issues that I have tried to fix as I've noticed.
 
 ## Resources:
+
+Learn about extending Advanced Sideboxes here: [Extensibility][https://github.com/WildcardSearch/Advanced-Sidebox/wiki/Extensibility]
 
 **Support**
 
