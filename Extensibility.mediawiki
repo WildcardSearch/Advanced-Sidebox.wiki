@@ -22,7 +22,7 @@ For a module to be accepted by Advanced Sidebox as a **Simple** add-on, it must 
 
 If everything is in order, Advanced Sidebox will attempt to load this add-on.
 
-====The Info
+====The Info====
 
 In the `_asb_info` function you will need to name and optionally describe your sidebox and define its type.
 
@@ -110,7 +110,7 @@ There are no certain rules for this function other than being named appropriatel
 
 Same as above, must be named correctly: `module_name_asb_uninstall` and clean up after your module!
 
-=====Plugins=====
+===Plugins===
 
 There are only two steps to this method.
 
@@ -143,7 +143,7 @@ function example_build_asb_template(&$box_types)
 
 That plugin (with an info function) will display a custom sidebox, albeit a very sparse box.
 
-====Things To Check====
+===Things To Check===
 
 Use this code to make sure Advanced Sidebox is active.
 
