@@ -18,8 +18,8 @@ For a module to be accepted by Advanced Sidebox as a **Simple** add-on, it must 
 
 2. A file must exist in this directory name `adv_sidebox_module.php` **and**
 3. This file must be a valid PHP file **and**
-4. This file must contain two functions: `module_name_info` and `module_name_build_template` **and**
-5. There must **not** be a function named `module_name_is_installed` or it will be assumed to require installation.
+4. This file must contain two functions: `module_name_asb_info` and `module_name_asb_build_template` **and**
+5. There must **not** be a function named `module_name_asb_is_installed` or it will be assumed to require installation.
 
 If everything is in order, Advanced Sidebox will attempt to load this add-on.
 
@@ -28,7 +28,7 @@ If everything is in order, Advanced Sidebox will attempt to load this add-on.
 In the _info function you will need to name and optionally describe your sidebox and define its type.
 
 ```php
-function example_info()
+function example_asb_info()
 {
 	return array
 	(
@@ -43,9 +43,9 @@ The `description` is used in the module manager only.
 
 The `stereo` option may seem a little confusing at first. Each sidebox can be placed or either side of the forum (or on both sides simultaneously. There are separate width controls for left and right sideboxes and with normal content that is fine because the box with contain the content whatever size.
 
-But what if a developer wanted to create a sidebox that resized images in tandem with the sidebox width setting? Since boxes can be displayed on either side (and your module doesn't know which side it will be displayed on) a mono box cannot suffice.
+But what if a developer wanted to create a sidebox that re-sized images in tandem with the sidebox width setting? Since boxes can be displayed on either side (and your module doesn't know which side it will be displayed on) a mono box cannot suffice.
 
-When creating a stereo box, your template variable will be 'split' into two channels: `module_name_l` and `module_name_r` and your `_build_template` routine will need to eval those variables if the `stereo` option is set to true.
+When creating a stereo box, your template variable will be 'split' into two channels: `module_name_l` and `module_name_r` and your `_asb_build_template` routine will need to eval those variables if the `stereo` option is set to true.
 
 ##### Mono Boxes
 
@@ -54,7 +54,7 @@ The info function only allows the admin to see your box type and use it. You sti
 For a mono box, use this pattern:
 
 ```php
-function example_build_template()
+function example_asb_build_template()
 {
 	// don't forget to declare your variable! will not work without this
 	global $example;
@@ -73,7 +73,7 @@ function example_build_template()
 For a stereo box, use this modified version: **note:** the info would need to reflect that this is stereo box for this code to work.
 
 ```php
-function example_build_template()
+function example_asb_build_template()
 {
 	// don't forget to declare your variables! will not work without this
 	global $example_l, $example_r, $theme;
@@ -97,19 +97,19 @@ function example_build_template()
 
 'Complex' may be a little bit of a stretch, but these modules don't auto-activate which means they make some sort of changes (settings, templates, etc.) that are required for them to work. Any module containing an `_is_installed` function is considered a complex module.
 
-If the `_is_installed` function exists, but no `_install` function is found then the module will **not** be installed.
+If the `_asb_is_installed` function exists, but no `_asb_install` function is found then the module will **not** be installed.
 
 ##### Install Check
 
-Use the same methods of a MyBB plugin to check for the changes your plugin makes. Return true if installed, false if not.
+`_asb_is_installed` uses the same methods of a MyBB plugin to check for the changes your plugin makes. Return true if installed, false if not.
 
 ##### Install
 
-There are no certain rules for this function other than being named appropriately: `module_name_install`. Install your module's settings, templates, style sheets, etc here.
+There are no certain rules for this function other than being named appropriately: `module_name_asb_install`. Install your module's settings, templates, style sheets, etc here.
 
 ##### Uninstall
 
-Same as above, must be named correctly: `module_name_uninstall` and clean up after your module!
+Same as above, must be named correctly: `module_name_asb_uninstall` and clean up after your module!
 
 #### Plugins
 
@@ -121,7 +121,7 @@ There are only two steps to this method.
 /*
  * This function will hook into acp_functions.php once to add this new box_type into the select for edit and then again to get the description when displaying all boxes
  */
-function example_box_types(&$box_types)
+function example_asb_box_types(&$box_types)
 {
 	// just add your template variable to the $box_types array
 	$box_types['example'] = 'Example';
@@ -132,7 +132,7 @@ function example_box_types(&$box_types)
 
 ```php
 // this function is called when it is time to display your box
-function example_build_template(&$box_types)
+function example_build_asb_template(&$box_types)
 {
 	// don't forget to declare your variable! will not work without this
 	global $example;
@@ -151,6 +151,6 @@ Use this code to make sure Advanced Sidebox is active.
 ```php
 if(defined("ADV_SIDEBOX"))
 {
-	$plugins->add_hook("adv_sidebox_output_end", "example_build_template");
+	// add hooks here
 }
 ```
