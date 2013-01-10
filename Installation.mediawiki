@@ -35,4 +35,4 @@ This version adds tables columns and changes the display order of some ACP setti
 #Copy the files
 #Install in ACP
 
-***Failure to delete the plugin's folder before upgrade will result in duplicate modules showing up that will no work correctly. Follow the instructions above***
+'''Failure to delete the plugin's folder before upgrade will result in duplicate modules showing up that will no work correctly. Follow the instructions above'''
