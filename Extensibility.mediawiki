@@ -31,18 +31,35 @@ function example_asb_info()
 	(
 		"name"				=>	'Example Box',
 		"description"			=>	'A simple box to illustrate extending Advanced Sideboxes',
-		"stereo"			=>	false
+		"stereo"			=>	false,
+		"wrap_content"			=>	true
 	);
 }
 ```
+====Name====
 
+This will serve as the title for the sidebox both in ACP and when displayed on the forum.
+
+====Description====
+
+Displayed in ACP in the modules screen.
+
+====Stereo====
 The `description` is used in the module manager only.
 
-The `stereo` option may seem a little confusing at first. Each sidebox can be placed or either side of the forum (or on both sides simultaneously. There are separate width controls for left and right sideboxes and with normal content that is fine because the box with contain the content whatever size.
+The `stereo` option may seem a little confusing at first. Each side box can be placed or either side of the forum (or on both sides simultaneously. There are separate width controls for left and right side boxes and with normal content that is fine because the box with contain the content whatever size.
 
-But what if a developer wanted to create a sidebox that re-sized images in tandem with the sidebox width setting? Since boxes can be displayed on either side (and your module doesn't know which side it will be displayed on) a mono box cannot suffice.
+But what if a developer wanted to create a side box that re-sized images in tandem with the side box width setting? Since boxes can be displayed on either side (and your module doesn't know which side it will be displayed on) a mono box cannot suffice.
 
 When creating a stereo box, your template variable will be 'split' into two channels: `module_name_l` and `module_name_r` and your `_asb_build_template` routine will need to eval those variables if the `stereo` option is set to true.
+
+====Wrap Content====
+
+If `wrap_content` is set to false then the 'box' table will not be provided. This can allow admin to create side boxes for spacing or to include more simple framed boxes for slideshows, ads, etc.
+
+If `wrap_content` is set to true, the content given will be wrapped in a table with a header (using the `name` parameter for a title) and expander.
+
+'''The output of a module can be any HTML that is valid withthin an HTML tbody element'''
 
 ====Mono Boxes====
 
@@ -56,7 +73,7 @@ function example_asb_build_template()
 	// don't forget to declare your variable! will not work without this
 	global $example;
 	
-	$template = '<table border=\\"0\\" cellspacing=\\"{$theme[\\'borderwidth\\']}\\" cellpadding=\\"{$theme[\\'tablespace\\']}\\" class=\\"tborder\\"><tr><td class=\\"thead\\"><strong>Hello World Mono</strong></td></tr><tr><td class=\\"trow1\\">{$hello_world}</td></tr></table><br />';
+	$template = '<tr><td class=\\"thead\\"><strong>Hello World Mono</strong></td></tr><tr><td class=\\"trow1\\">{$hello_world}</td></tr>';
 	
 	// set any variables in your template (or string as in this case) here just before the eval
 	$hello_world = "Same from either side.";
@@ -65,7 +82,7 @@ function example_asb_build_template()
 }
 ```
 
-====Stereo====
+====Stereo Boxes====
 
 For a stereo box, use this modified version: **note:** the info would need to reflect that this is stereo box for this code to work.
 
@@ -75,7 +92,7 @@ function example_asb_build_template()
 	// don't forget to declare your variables! will not work without this
 	global $example_l, $example_r, $theme;
 	
-	$template = '<table border=\\"0\\" cellspacing=\\"{$theme[\\'borderwidth\\']}\\" cellpadding=\\"{$theme[\\'tablespace\\']}\\" class=\\"tborder\\"><tr><td class=\\"thead\\"><strong>Hello World Stereo</strong></td></tr><tr><td class=\\"trow1\\">{$hello_world}</td></tr></table><br />';
+	$template = '<tr><td class=\\"thead\\"><strong>Hello World Stereo</strong></td></tr><tr><td class=\\"trow1\\">{$hello_world}</td></tr>';
 	
 	// set any variables in your template (or string as in this case) here just before the eval
 	$hello_world = "Different content on the left";
@@ -139,7 +156,7 @@ function example_build_asb_template(&$box_types)
 }
 ```
 
-That plugin (with an info function) will display a custom sidebox, albeit a very sparse box.
+That plugin (with an info function) will display a custom side box, albeit a very sparse box.
 
 ==Things To Check==
 
