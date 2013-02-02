@@ -16,7 +16,7 @@ For a module to be accepted by Advanced Sidebox as a **Simple** add-on, it must 
 #A file must exist in this directory name `adv_sidebox_module.php` **and**
 #This file must be a valid PHP file **and**
 #This file must contain two functions: `module_name_asb_info` and `module_name_asb_build_template` **and**
-#There must **not** be a function named `module_name_asb_is_installed` or it will be assumed to require installation.
+#There must **not** be templates specified in the `_info()` function return or it will be assumed to require installation.
 
 If everything is in order, Advanced Sidebox will attempt to load this add-on.
 
@@ -29,37 +29,24 @@ function example_asb_info()
 {
 	return array
 	(
-		"name"				=>	'Example Box',
-		"description"			=>	'A simple box to illustrate extending Advanced Sideboxes',
-		"stereo"			=>	false,
-		"wrap_content"			=>	true
+		// serves as the default title for side boxes created with this add-on
+		"name"					=>	'Your Title Here',
+		"description"			=>	'A description here',
+		"version"				=>	'1' // 1 not 1.0 / 1.1 not 1.10,
+		"wrap_content"		=>	true
 	);
 }
 ```
-====Name====
 
-This will serve as the title for the sidebox both in ACP and when displayed on the forum.
-
-====Description====
-
-Displayed in ACP in the modules screen.
-
-====Stereo====
 The `description` is used in the module manager only.
 
-The `stereo` option may seem a little confusing at first. Each side box can be placed or either side of the forum (or on both sides simultaneously. There are separate width controls for left and right side boxes and with normal content that is fine because the box with contain the content whatever size.
+The `stereo` option may seem a little confusing at first. Each sidebox can be placed or either side of the forum (or on both sides simultaneously. There are separate width controls for left and right sideboxes and with normal content that is fine because the box with contain the content whatever size.
 
-But what if a developer wanted to create a side box that re-sized images in tandem with the side box width setting? Since boxes can be displayed on either side (and your module doesn't know which side it will be displayed on) a mono box cannot suffice.
+But what if a developer wanted to create a sidebox that re-sized images in tandem with the sidebox width setting? Since boxes can be displayed on either side (and your module doesn't know which side it will be displayed on) a mono box cannot suffice.
 
 When creating a stereo box, your template variable will be 'split' into two channels: `module_name_l` and `module_name_r` and your `_asb_build_template` routine will need to eval those variables if the `stereo` option is set to true.
 
-====Wrap Content====
-
-If `wrap_content` is set to false then the 'box' table will not be provided. This can allow admin to create side boxes for spacing or to include more simple framed boxes for slideshows, ads, etc.
-
-If `wrap_content` is set to true, the content given will be wrapped in a table with a header (using the `name` parameter for a title) and expander.
-
-'''The output of a module can be any HTML that is valid withthin an HTML tbody element'''
+As a developer you need not worry about that because the core handles all of this for you-- all you need to do is include `"stereo" => true,` in your `_info()` function.
 
 ====Mono Boxes====
 
@@ -68,95 +55,27 @@ The info function only allows the admin to see your box type and use it. You sti
 For a mono box, use this pattern:
 
 ```php
-function example_asb_build_template()
+function example_asb_build_template($settings, $template_var)
 {
 	// don't forget to declare your variable! will not work without this
-	global $example;
+	global $$template_var;
 	
-	$template = '<tr><td class=\\"thead\\"><strong>Hello World Mono</strong></td></tr><tr><td class=\\"trow1\\">{$hello_world}</td></tr>';
+	// create a text template that includes template variables
+	$template = '
+	<tr>
+		<td class=\"trow1\">{$hello_world}</td>
+	</tr>';
 	
 	// set any variables in your template (or string as in this case) here just before the eval
 	$hello_world = "Same from either side.";
 	
-	eval("\\$example = \\"" . $template . "\\";");
+	// eval() your passed template variable to store the content
+	eval("\\$" . $template_var . " = \\"" . $template . "\\";");
 }
 ```
-
-====Stereo Boxes====
-
-For a stereo box, use this modified version: **note:** the info would need to reflect that this is stereo box for this code to work.
-
-```php
-function example_asb_build_template()
-{
-	// don't forget to declare your variables! will not work without this
-	global $example_l, $example_r, $theme;
-	
-	$template = '<tr><td class=\\"thead\\"><strong>Hello World Stereo</strong></td></tr><tr><td class=\\"trow1\\">{$hello_world}</td></tr>';
-	
-	// set any variables in your template (or string as in this case) here just before the eval
-	$hello_world = "Different content on the left";
-	
-	// then eval your variable and it will show up :)
-	eval("\\$example_l = \\"" . $template . "\\";");
-	
-	// set any variables in your template (or string as in this case) here just before the eval
-	$hello_world = "Different content on the right";
-	
-	eval("\\$example_r = \\"" . $template . "\\";");
-}
-```
-
 ===Complex Modules===
 
-'Complex' may be a little bit of a stretch, but these modules don't auto-activate which means they make some sort of changes (settings, templates, etc.) that are required for them to work. Any module containing an `_asb_is_installed` function is considered a complex module.
-
-If the `_asb_is_installed` function exists, but no `_asb_install` function is found then the module will **not** be installed.
-
-====Install Check====
-
-`_asb_is_installed` uses the same methods of a MyBB plugin to check for the changes your plugin makes. Return true if installed, false if not.
-
-====Install====
-
-There are no certain rules for this function other than being named appropriately: `module_name_asb_install`. Install your module's settings, templates, style sheets, etc here.
-
-====Uninstall====
-
-Same as above, must be named correctly: `module_name_asb_uninstall` and clean up after your module!
-
-==Plugins==
-
-There are only two steps to this method.
-
-1. hook into `adv_sidebox_box_types` to add your custom template variable:
-
-```php
-/*
- * This function will hook into acp_functions.php once to add this new box_type into the select for edit and then again to get the description when displaying all boxes
- */
-function example_asb_box_types(&$box_types)
-{
-	// just add your template variable to the $box_types array
-	$box_types['example'] = 'Example';
-}
-```
-
-2. Hook into `adv_sidebox_output_end` to define your template variable:
-
-```php
-// this function is called when it is time to display your box
-function example_build_asb_template(&$box_types)
-{
-	// don't forget to declare your variable! will not work without this
-	global $example;
-	
-	// then eval your variable and it will show up :)
-	eval("\\$example = \\"" . "Hello world" . "\\";");
-}
-```
-
-That plugin (with an info function) will display a custom side box, albeit a very sparse box.
+'Complex' may be a little bit of a stretch, but these modules don't auto-activate which means they make some sort of changes (templates) that are required for them to work. Any module containing templates in its `_asb_info` function is considered a complex module.
 
 ==Things To Check==
 

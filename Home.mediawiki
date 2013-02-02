@@ -1,3 +1,5 @@
+[[asb_logo_320.png]]
+
 This plugin is meant to make adding, editing and managing forum sideboxes much easier. It is even [https://github.com/WildcardSearch/Advanced-Sidebox/wiki/Extensibility extensible] so that other plugins can add a new box type for admin to choose from and developers can create single file modules that automatically integrate (without using hooks).
 
 ==History==
@@ -8,17 +10,18 @@ The plugin builds from the original Nayar sidebox but with quite a change in int
 
 [[ss_ACP_2.gif]]
 
-The Who's Online Box originally featured a list of online members name links, but has been changed to avatar links. To control their display, two new settings were added in ACP. One to control how many avatars to display per row and another to manage the maximum amount of rows. Functionality is installed to automatically size the avatars based up these variables and the width of the sidebox. If the maximum number of images is reached, the last will be replaced by a 'See all . . .' image linking to WOL. Users who have been marked as invisible will be shown to staff with a red border.
 
-[[ss_index_left.gif]]
-
-The latest threads box now uses `gotounread` jump link arrows ![Go to the first unread post](http://www.rantcentralforums.com/images/jump.gif) and allows longer, two-line titles.
-
-Admin may deactivate sideboxes for specific theme(s) and users can individually disable sideboxes as well.
-
-In the original plugin there was much wasted execution. For example, if the admin set Show On Index to 'No', as the user browses the forum every visit to index.php will still execute all the template building code borrowed from portal.php. Many checks are now made to prevent execution of code unnecessarily. If there are no boxes added, settings are off for the script, the user has disabled sideboxes or the theme currently being used is on the list to EXCLUDE then none of the portal.php code will be processed.
-
-My [http://www.rantcentralforums.com/index.php forum] has used this plugin for over a year, although it has been in various stages of development at different times and I don't always use the latest version. It seems stable and has shown only small issues that I have tried to fix as I've noticed.
+#Create an unlimited amount of sideboxes
+#Control which script(s) the sideboxes display in
+#Manage modules to add new side box types easily.
+#Create and save custom side box types that can be reused
+#Side boxes that expand/collapse just like the MyBB core windows
+#Side boxes use cookies to remember expand/collapse state
+#Ability to disable the plugin for specific themes
+#Intuitive side box management page in ACP
+#Import/Export custom sideboxes to XML to backup, restore and share
+#Option for users to individually disable sideboxes
+#Extensible from plugins and single file modules
 
 ==Resources==
 
