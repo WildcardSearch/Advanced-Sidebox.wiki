@@ -63,7 +63,7 @@ function example_asb_build_template($settings, $template_var)
 	// create a text template that includes template variables
 	$template = '
 	<tr>
-		<td class=\"trow1\">{$hello_world}</td>
+		<td class=\\"trow1\\">{$hello_world}</td>
 	</tr>';
 	
 	// set any variables in your template (or string as in this case) here just before the eval
