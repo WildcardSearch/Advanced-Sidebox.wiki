@@ -4,7 +4,9 @@ This plugin is meant to make adding, editing and managing forum sideboxes much e
 
 ==History==
 
-The plugin builds from the original Nayar sidebox but with quite a change in interface. As shown below you can now use a modular approach to adding, removing and editing sideboxes. Also, instead of one or two custom boxes, the admin can create as many sideboxes as desired, with custom content- on either side or both. Also featured in the above image, the plugin creates a tab in the plugins menu of ACP to house the sidebox management functions. This made several of the original settings unnecessary and so they were removed.
+The plugin builds from the original concept of altering templates from the cache but with quite a change in interface and internal design. Using a modular approach to adding, removing and editing sideboxes makes the process much more simple-- and it is also much more powerful as well.
+
+Instead of one or two custom boxes, the admin can create as many sideboxes as desired, with custom content- on either side or both. The plugin creates a tab in the Configuration menu of ACP to house the sidebox management functions.
 
 ==Features==
 

@@ -6,17 +6,16 @@ As you read these methods, it will start to get a little redundant, but in the s
 
 ==Modules==
 
-Modules work very similar to plugins with the exception that there aren't separate 'activation' and 'install' functions. Simple modules are automatically active when the files are copied and all criteria are met; complex modules require installation first.
+Add-on modules help allow ASB to function more efficiently when working with various side box types and also allow the plugin to be extended by other developers. I'll try to detail the process of creating a module here. Look for some example modules soon.
 
-===Simple Modules===
+===Valid Modules===
 
 For a module to be accepted by Advanced Sidebox as a **Simple** add-on, it must meet these criteria:
 
-#The files must be placed in `inc/plugins/adv_sidebox/modules/module_name`, replacing `module_name` with your template variable base. For instance, if I wanted to make a box called *New Movie Trailers*, my template variable might be called `movie_trailers`. So the module name would be `movie_trailers` and the template variable would be `{$movie_trailers}` . . .
+#The files must be placed in inc/plugins/adv_sidebox/modules/module_name, replacing 'module_name' with your template variable base. For instance, if I wanted to make a box called *New Movie Trailers*, my template variable might be called 'movie_trailers'. So the module name would be 'movie_trailers' and the template variable would be $movie_trailers . . .
 #A file must exist in this directory name `adv_sidebox_module.php` **and**
 #This file must be a valid PHP file **and**
-#This file must contain two functions: `module_name_asb_info` and `module_name_asb_build_template` **and**
-#There must **not** be templates specified in the `_info()` function return or it will be assumed to require installation.
+#This file must contain two functions: `module_name_asb_info` and `module_name_asb_build_template`
 
 If everything is in order, Advanced Sidebox will attempt to load this add-on.
 
@@ -29,33 +28,22 @@ function example_asb_info()
 {
 	return array
 	(
-		// serves as the default title for side boxes created with this add-on
 		"name"					=>	'Your Title Here',
 		"description"			=>	'A description here',
-		"version"				=>	'1' // 1 not 1.0 / 1.1 not 1.10,
+		"version"					=>	'1' // 1 not 1.0 / 1.1 not 1.10,
 		"wrap_content"		=>	true
 	);
 }
 ```
 
-The `description` is used in the module manager only.
+name - serves as the default title for side boxes created with this add-on
 
-The `stereo` option may seem a little confusing at first. Each sidebox can be placed or either side of the forum (or on both sides simultaneously. There are separate width controls for left and right sideboxes and with normal content that is fine because the box with contain the content whatever size.
-
-But what if a developer wanted to create a sidebox that re-sized images in tandem with the sidebox width setting? Since boxes can be displayed on either side (and your module doesn't know which side it will be displayed on) a mono box cannot suffice.
-
-When creating a stereo box, your template variable will be 'split' into two channels: `module_name_l` and `module_name_r` and your `_asb_build_template` routine will need to eval those variables if the `stereo` option is set to true.
-
-As a developer you need not worry about that because the core handles all of this for you-- all you need to do is include `"stereo" => true,` in your `_info()` function.
-
-====Mono Boxes====
+description - is used in the module manager info
 
 The info function only allows the admin to see your box type and use it. You still need to tell it what to display. (Keep in mind that we are still using the `example` base-name from the previous example).
 
-For a mono box, use this pattern:
-
 ```php
-function example_asb_build_template($settings, $template_var)
+function example_asb_build_template($settings, $template_var, $width)
 {
 	// don't forget to declare your variable! will not work without this
 	global $$template_var;
@@ -73,9 +61,12 @@ function example_asb_build_template($settings, $template_var)
 	eval("\\$" . $template_var . " = \\"" . $template . "\\";");
 }
 ```
-===Complex Modules===
 
-'Complex' may be a little bit of a stretch, but these modules don't auto-activate which means they make some sort of changes (templates) that are required for them to work. Any module containing templates in its `_asb_info` function is considered a complex module.
+====The Parameters===
+
+$settings - used when the add-on module has individual settings, passes an associative array of add-on settings
+$template_var - is the encode base name of the add-on module use to create the unique template variable for each box
+$width - side box columns (left/right) can have different widths so this value is provided to better size content based on the different value. The appropriate value for the side box's position will be passed
 
 ==Things To Check==
 
