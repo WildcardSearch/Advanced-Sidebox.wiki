@@ -64,11 +64,11 @@ function example_asb_build_template($settings, $template_var, $width)
 
 ===The Parameters===
 
-***$settings*** - used when the add-on module has individual settings, passes an associative array of add-on settings
+''$settings'' - used when the add-on module has individual settings, passes an associative array of add-on settings
 
-***$template_var*** - is the encode base name of the add-on module use to create the unique template variable for each box
+''$template_var' - is the encode base name of the add-on module use to create the unique template variable for each box
 
-***$width*** - side box columns (left/right) can have different widths so this value is provided to better size content based on the different value. The appropriate value for the side box's position will be passed
+''$width'' - side box columns (left/right) can have different widths so this value is provided to better size content based on the different value. The appropriate value for the side box's position will be passed
 
 ==Things To Check==
 
