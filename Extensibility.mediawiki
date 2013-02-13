@@ -12,10 +12,11 @@ Add-on modules help allow ASB to function more efficiently when working with var
 
 For a module to be accepted by Advanced Sidebox as a **Simple** add-on, it must meet these criteria:
 
-#The files must be placed in inc/plugins/adv_sidebox/modules/module_name, replacing 'module_name' with your template variable base. For instance, if I wanted to make a box called *New Movie Trailers*, my template variable might be called 'movie_trailers'. So the module name would be 'movie_trailers' and the template variable would be $movie_trailers . . .
-#A file must exist in this directory name `adv_sidebox_module.php` **and**
+#A file must exist in the modules directory (inc/plugins/adv_sidebox/modules) named `module_name.php` **and**
 #This file must be a valid PHP file **and**
 #This file must contain two functions: `module_name_asb_info` and `module_name_asb_build_template`
+
+**replace 'module_name' with the base_name for your module**
 
 If everything is in order, Advanced Sidebox will attempt to load this add-on.
 
