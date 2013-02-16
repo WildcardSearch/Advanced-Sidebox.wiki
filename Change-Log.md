@@ -1,3 +1,5 @@
+02-11-2013 - 1.5 released adding four new scripts and a completely redesigned template handler
+
 02-08-2013 - 1.4.2 to add context-sensitive help to ACP pages, fix a bug where random quotes modules was allowing bb code to display unparsed and reworked the add/edit side box page to preserve custom titles implicitly.
 
 02-07-2013 - 1.4.1 released to fix bug where custom boxes did not receive content
