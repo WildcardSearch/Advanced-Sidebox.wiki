@@ -8,7 +8,8 @@ Uninstall in ACP and remove all files.
 
  inc/languages/adv_sidebox.lang.php
  inc/plugins/adv_sidebox.php
- inc/plugins/adv_sidebox <-- delete entire directory
+ inc/plugins/adv_sidebox <-- delete entire directory and all subdirectories
+ inc/jscripts/adv_sidebox.js and adv_sidebox_acp.js
 
 ==Upgrade==
 
