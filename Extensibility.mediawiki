@@ -44,8 +44,14 @@ description - is used in the module manager info
 The info function only allows the admin to see your box type and use it. You still need to tell it what to display. (Keep in mind that we are still using the `example` base-name from the previous example).
 
 ```php
-function example_asb_build_template($settings, $template_var, $width)
+function example_asb_build_template($args)
 {
+	// retrieve side box box settings
+	foreach(array('settings', 'template_var', 'width') as $key)
+	{
+		$$key = $args[$key];
+	}
+
 	// don't forget to declare your variable! will not work without this
 	global $$template_var;
 
@@ -76,7 +82,7 @@ function example_asb_build_template($settings, $template_var, $width)
 Use this code to make sure Advanced Sidebox is active.
 
 ```php
-if(defined("ADV_SIDEBOX"))
+if(defined("IN_ASB"))
 {
 	// add hooks here
 }
