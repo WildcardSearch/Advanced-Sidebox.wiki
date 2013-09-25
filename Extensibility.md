@@ -22,7 +22,7 @@ The info function only allows the admin to see your box type and use it. You sti
 
 ### Minimum Info
 
-In the `_asb_info` function you will need to name and optionally describe your module and define its type.
+In the `_info()` function you will need to name and optionally describe your module and define its type.
 
 ```php
 function asb_example_info()
