@@ -2,9 +2,9 @@
 
 ### Installation
 
-#Copy all the files to the root directory of your forum. The directories are already structured for you.
-#Install & Activate '''Advanced Sidebox''' in ACP and configure the settings for the plugin.
-#You must add '''at least one sidebox''' for anything to display on your forum at all.
+1. Copy all the files to the root directory of your forum. The directories are already structured for you.
+2. nstall & Activate '''Advanced Sidebox''' in ACP and configure the settings for the plugin.
+3. You must add '''at least one sidebox''' for anything to display on your forum at all.
 
 ### Removal
 
