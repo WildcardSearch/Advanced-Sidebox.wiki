@@ -1,4 +1,4 @@
-## ASB 2.0==
+## ASB 2.0
 
 ### Installation
 
