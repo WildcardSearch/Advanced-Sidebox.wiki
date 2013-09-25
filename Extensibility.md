@@ -16,7 +16,7 @@ For a module to be accepted by Advanced Sidebox as a valid add-on, it must meet 
 
 If everything is in order, Advanced Sidebox will attempt to load this add-on.
 
-## Module Info'
+## Module Info
 
 The info function only allows the admin to see your box type and use it. You still need to tell it what to display. (Keep in mind that we are still using the `example` base-name from the previous example).
 
@@ -108,7 +108,7 @@ After the content has been produced and is ready to store for ASB to use, you si
 $template_var = $args['template_var'];
 global $template_var, $templates;
 
-eval("\$template_var = \"" . $templates->get('template_name') . "\";");
+eval("\\$template_var = \\"" . $templates->get('template_name') . "\\";");
 ```
 
 ## Using AJAX Refresh
