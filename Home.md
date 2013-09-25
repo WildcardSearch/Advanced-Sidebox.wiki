@@ -1,4 +1,4 @@
-![ASB Logo](images/asb_logo_320.png)
+![ASB Logo](wiki/asb_logo_320.png)
 
 This plugin makes adding, editing and managing forum sideboxes much easier. It is even [extensible](https://github.com/WildcardSearch/Advanced-Sidebox/wiki/Extensibility) so that other plugins can add a new box type for admin to choose from and developers can create single file modules that automatically integrate (without using hooks).
 
@@ -10,7 +10,7 @@ Instead of one or two custom boxes, the admin can create as many sideboxes as de
 
 ## Features
 
-![GitHub Logo](images/ss_ACP_2.gif)
+![GitHub Logo](wiki/ss_ACP_2.gif)
 
 
 * Create an unlimited amount of side boxes
