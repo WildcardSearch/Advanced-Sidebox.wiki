@@ -47,7 +47,6 @@ function asb_example_info()
 * `settings` - (array) an unindexed array of MyBB standard ACP setting definitions
 * `templates` - (array) an unindexed array of MyBB standard ACP template definitions
 * `xmlhttp` - (bool) true to add the ability of AJAX refresh to the module (requires `_xmlhttp()` function)
-* `discarded_settings` - (array) - for module upgrades that remove previously used settings, an array of the setting names
 * `discarded_templates` - (array) - for module upgrades that remove previously used templates, an array of the template names
 
 ## Template Building
@@ -62,10 +61,7 @@ This is an example of a simple module's `_build_template()` function (staying wi
 function asb_example_build_template($args)
 {
 	// retrieve side box box settings
-	foreach(array('settings', 'template_var', 'width') as $key)
-	{
-		$$key = $args[$key];
-	}
+	extract($args);
 
 	// don't forget to declare your variable! will not work without this
 	global $$template_var;
@@ -81,7 +77,7 @@ EOF;
 
 ### Retrieving The Module Settings
 
-In the previous example, I included the standard `foreach()` I use to retrieve the add-on module's particular settings for reference only-- in that given example it is unnecessarily complicated. The contents of the entire function could have been simplified to this:
+In the previous example, I included the standard `extract()` I use to retrieve the add-on module's particular settings for reference only-- in that given example it is unnecessarily complicated. The contents of the entire function could have been simplified to this:
 
 ```php
 global $$args['template_var'];
@@ -145,10 +141,7 @@ The `_build_template()` function and the `_xmlhttp()` function both need the sam
 function asb_example_build_template($args)
 {
 	// retrieve side box box settings
-	foreach(array('settings', 'dateline', 'width') as $key)
-	{
-		$$key = $args[$key];
-	}
+	extract($args);
 
 	global $$template_var;
 	$$template_var = asb_example_get_content();
@@ -158,10 +151,7 @@ function asb_example_build_template($args)
 function asb_example_xmlhttp($args)
 {
 	// retrieve side box box settings
-	foreach(array('settings', 'dateline', 'width') as $key)
-	{
-		$$key = $args[$key];
-	}
+	extract($args);
 
 	$content = asb_example_get_content();
 	if($content)
