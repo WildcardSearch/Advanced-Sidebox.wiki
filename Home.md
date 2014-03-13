@@ -4,9 +4,11 @@ This plugin makes adding, editing and managing forum side boxes much easier. It 
 
 ## History
 
-The plugin builds from the original concept of altering templates from the cache but with quite a change in interface and internal design. Using a modular approach to adding, removing and editing side boxes makes the process much more simple-- and it is also much more powerful as well.
+I started using Nayar's plugin in 2010 , but it didn't quite satisfy me. I felt that it was too hard to customize and it lacked power. On top of that, the interface was clunky and full of unnecessary settings. This plugin is the product of a modular approach to the concept of altering templates from the cache to produce forum side boxes.
 
-Instead of one or two custom boxes, the admin can create as many side boxes as desired, with custom content- on either side or both. The plugin creates a tab in the Configuration menu of ACP to house the side box management functions.
+Instead of one or two custom boxes, the admin can create as many side boxes as desired, with custom content- on either side or both. In the old plugins I've tried , each side box is limited to on/off settings and most of the side box plugins don't even include templates so that admin can customize them.
+
+In stead of settings to control the side boxes globally, each side box has its own properties that can be controlled in the Configuration menu of ACP. The drag and drop interface makes adding and editing side boxes easy and the custom boxes simplify adding static HTML to your forum's sides.
 
 ## Features
 
@@ -23,9 +25,11 @@ Instead of one or two custom boxes, the admin can create as many side boxes as d
 * Intuitive side box management page in ACP
 * Import/Export custom side boxes to XML to backup, restore and share
 * Option for users to individually disable side boxes
-* Extensible from plugins and single file modules
+* Extensible from single file modules
 
 ## Resources
+
+[FAQ - Frequently Asked Questions](https://github.com/WildcardSearch/Advanced-Sidebox/wiki/FAQ)
 
 [Installation](https://github.com/WildcardSearch/Advanced-Sidebox/wiki/Installation)
 
