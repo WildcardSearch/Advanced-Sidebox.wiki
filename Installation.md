@@ -3,15 +3,21 @@
 ### Installation
 
 1. Copy all the files to the root directory of your forum. The directories are already structured for you.
-2. Install & Activate '''Advanced Sidebox''' in ACP and configure the settings for the plugin.
-3. You must add '''at least one sidebox''' for anything to display on your forum at all.
+2. Install & Activate Advanced Sidebox in ACP and configure the settings for the plugin.
+3. You must add *at least one sidebox* for anything to display on your forum at all.
 
 ### Removal
 
 Uninstall in ACP and remove all files.
 
 * inc/admin/jscripts/asb.js
+* inc/admin/jscripts/asb.min.js
+* inc/admin/jscripts/asb_modal.js
+* inc/admin/jscripts/asb_modal.min.js
 * inc/admin/jscripts/asb_scripts.js
+* inc/admin/jscripts/asb_scripts.min.js
+* inc/admin/jscripts/asb_sideboxes.js
+* inc/admin/jscripts/asb_sideboxes.min.js
 * inc/admin/styles/asb_acp.css
 * inc/languages/asb.lang.php
 * inc/languages/asb_addon.lang.php
@@ -19,6 +25,10 @@ Uninstall in ACP and remove all files.
 * inc/plugins/asb.php
 * inc/plugins/asb/ <-- delete entire directory and all subdirectories
 * jscripts/asb.js
+* jscripts/asb.min.js
+* jscripts/asb_xmlhttp.js
+* jscripts/asb_xmlhttp.min.js
+* jscripts/asb/ <-- delete entire directory and all subdirectories
 
 ### Upgrade
 

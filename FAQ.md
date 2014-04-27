@@ -1,8 +1,8 @@
-##FAQ - Frequently Asked Questions
+##Frequently Asked Questions
 
 ###I've just installed the plugin but my forum looks the same (no sidebars).
 
-When ASB is initially installed, no changes are made to your forum's look and feel. For the side boxes to appear they must be added in the ACP page. Go to ACP -> Configuration -> Advanced Sidebox and drag a module over either column and drop it. A modal window will allow you to customize it      . When you are done save the box and refresh your forum.
+When ASB is initially installed, no changes are made to your forum's look and feel. For the side boxes to appear they must be added in the ACP page. Go to ACP -> Configuration -> Advanced Sidebox and drag a module over either column and drop it. A modal window will allow you to customize it. When you are done save the box and refresh your forum.
 
 ###Side boxes are showing up everywhere but forumdisplay
 ###Side boxes are showing up everywhere but showthread
@@ -25,7 +25,7 @@ Two: `$mybb` and `$lang` are available in custom side boxes. Earlier on more wer
 
 ###Are there any more side box types?
 
-Yes. [Tanweth](https://github.com/Tanweth) has create two as of this edit and they are both hosted on GitHub, the MyBB mods site and [here](https://github.com/WildcardSearch/Advanced-Sidebox/wiki/Addons) in our list of modules (that we hope will soon contain more mods).
+Yes. [Tanweth](https://github.com/Tanweth) has create two as of this edit and they are both hosted on GitHub, the MyBB mods site and in our list of modules (that we hope will soon contain more mods).
 
 A list will be maintained here of all available modules: [Addons](https://github.com/WildcardSearch/Advanced-Sidebox/wiki/Addons)
 
