@@ -6,7 +6,7 @@ This plugin makes managing forum side boxes much easier. It is even [extensible]
 
 I started using Nayar's plugin in 2010, but it didn't quite satisfy me. I felt that it was too hard to customize, lacked power and the interface was clunky. This plugin is the product of a modular approach to the concept of altering templates from the cache to produce forum side boxes.
 
-Instead of one or two custom boxes, admin can create as many side boxes as desired with custom content on either side or both. In the old plugins I've tried , each side box is limited to on/off settings and most of the side box plugins don't even include templates so that admin can customize them.
+Instead of one or two custom boxes, admin can create as many side boxes as desired with custom content on either side or both. In the old plugins I've tried, each side box is limited to on/off settings and most of the side box plugins don't even include templates so that admin can customize them.
 
 Instead of settings to control the side boxes globally, each side box has its own properties that can be controlled in the Configuration menu of ACP. The drag and drop interface makes adding and editing side boxes easy and the custom boxes simplify adding static HTML to your forum's sides.
 
@@ -23,7 +23,7 @@ Instead of settings to control the side boxes globally, each side box has its ow
 * side boxes use cookies to remember expand/collapse state
 * ability to disable the plugin for specific themes
 * intuitive side box management page in ACP
-* import/Export custom side boxes to XML to backup, restore and share
+* import/export custom side boxes to XML to backup, restore and share
 * option for users to individually disable side boxes
 * extensible from single file modules
 
