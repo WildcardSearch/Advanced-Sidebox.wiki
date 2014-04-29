@@ -69,6 +69,9 @@ function asb_example_build_template($args)
 		<td class="trow1">Same from either side.</td>
 	</tr>
 EOF;
+
+	// return true if your box has content, false if not
+	return true;
 }
 ```
 
@@ -88,7 +91,7 @@ However when using more than one of the parameters passed in `$args`, I find tha
 * `$settings` - (array) - used when the add-on module has individual settings, passes an associative array of add-on settings
 * `$template_var` - (string) - is the encode base name of the add-on module use to create the unique template variable for each box
 * `$width` - (int) - side box columns (left/right) can have different widths so this value is provided to better size content based on the different value. The appropriate value for the side box's position will be passed
-* `script` - (string) - the original location the side box was displayed on with environment parameters-- useful for XMLHTTP routines that redirect
+* `$script` - (string) - the original location the side box was displayed on with environment parameters-- useful for XMLHTTP routines that redirect
 
 ###Globalizing The Template Variables
 
@@ -116,4 +119,4 @@ if(!defined("IN_ASB") || !defined('IN_MYBB'))
 }
 ```
 
-For a simple example of the basics, look here: https://github.com/Advanced-Sidebox/Examples/blob/master/Upload/inc/plugins/asb/modules/simple_example.php
+For a simple example of the basics, look here: [Simple Module Example](https://github.com/Advanced-Sidebox/Examples/blob/master/Upload/inc/plugins/asb/modules/simple_example.php)

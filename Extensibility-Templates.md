@@ -41,4 +41,4 @@ function asb_example_build_template($args)
 }
 ```
 
-The above example is a very simple picture of what templates can do. For a slightly clearer picture, look here: https://github.com/Advanced-Sidebox/Examples/blob/master/Upload/inc/plugins/asb/modules/template_example.php
+The above example is a very simple picture of what templates can do. For a slightly clearer picture, look here: [Simple Template Example](https://github.com/Advanced-Sidebox/Examples/blob/master/Upload/inc/plugins/asb/modules/template_example.php)

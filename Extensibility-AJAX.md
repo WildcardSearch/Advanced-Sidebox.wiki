@@ -113,4 +113,4 @@ This is in place to allow you to do some less intensive checking before you atte
 
 Once you have all of these things in place your module is now AJAX-ready. Just create an instance, set a valid refresh rate and then watch it work. :smile:
 
-For a working version, look here: https://github.com/Advanced-Sidebox/Examples/blob/master/Upload/inc/plugins/asb/modules/ajax_example.php
+For a working version, look here: [AJAX Example](https://github.com/Advanced-Sidebox/Examples/blob/master/Upload/inc/plugins/asb/modules/ajax_example.php)
