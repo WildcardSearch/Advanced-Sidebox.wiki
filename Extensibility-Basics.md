@@ -105,5 +105,15 @@ global $template_var, $templates;
 eval("\$template_var = \"" . $templates->get('template_name') . "\";");
 ```
 
-For a simple example of the basics, look here: https://github.com/Advanced-Sidebox/Examples/blob/master/Upload/inc/plugins/asb/modules/simple_example.php
+##Validation Check
 
+At the beginning of your module file, use this code to make sure that the file is being required by a valid MyBB instance and that Advanced Sidebox is active.
+
+```php
+if(!defined("IN_ASB") || !defined('IN_MYBB'))
+{
+	die('You are not allowed to directly access this resource.');
+}
+```
+
+For a simple example of the basics, look here: https://github.com/Advanced-Sidebox/Examples/blob/master/Upload/inc/plugins/asb/modules/simple_example.php
