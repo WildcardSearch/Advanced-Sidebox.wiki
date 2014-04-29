@@ -5,6 +5,9 @@ The default modules can be removed from the plugin to illustrate the point that 
 Because of the length of this document, I am attempting to break it up into smaller sections in order to make it easier to digest.
 
 [The Basics](https://github.com/WildcardSearch/Advanced-Sidebox/wiki/Extensibility-Basics)
+
 [Using Settings](https://github.com/WildcardSearch/Advanced-Sidebox/wiki/Extensibility-Settings)
+
 [Using Templates](https://github.com/WildcardSearch/Advanced-Sidebox/wiki/Extensibility-Templates)
+
 [Using AJAX Refresh](https://github.com/WildcardSearch/Advanced-Sidebox/wiki/Extensibility-AJAX)
