@@ -17,3 +17,5 @@ Because of the length of this document, I am attempting to break it up into smal
 [Using Templates](https://github.com/WildcardSearch/Advanced-Sidebox/wiki/Extensibility-Templates)
 
 [Using AJAX Refresh](https://github.com/WildcardSearch/Advanced-Sidebox/wiki/Extensibility-AJAX)
+
+[ASB Example Modules](https://github.com/Advanced-Sidebox/Examples)
