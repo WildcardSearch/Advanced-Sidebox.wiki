@@ -1,4 +1,4 @@
-![ASB Logo](wiki/images/asb_logo_320.png)
+![ASB Logo](images/asb_logo_320.png)
 
 ## ASB 2.0
 

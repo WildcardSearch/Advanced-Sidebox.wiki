@@ -1,4 +1,4 @@
-![ASB Logo](wiki/images/asb_logo_320.png)
+![ASB Logo](images/asb_logo_320.png)
 
 So far there is only one active ASB module author, but developing a module isn't as difficult as you might think. Take a look at our [extensibility wiki](https://github.com/WildcardSearch/Advanced-Sidebox/wiki/Extensibility) and submit your mod to be shared by the community.
 

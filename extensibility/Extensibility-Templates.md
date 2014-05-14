@@ -1,4 +1,4 @@
-![ASB Logo](wiki/images/asb_logo_320.png)
+![ASB Logo](images/asb_logo_320.png)
 
 This document is designed to explain the concepts of using templates with an Advanced Sidebox addon module. For further details, view the entire list of extensibility documents: [Extensibility Docs](https://github.com/WildcardSearch/Advanced-Sidebox/wiki/Extensibility)
 
