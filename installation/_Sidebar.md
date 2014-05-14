@@ -1,4 +1,4 @@
-[Installation](https://github.com/WildcardSearch/Advanced-Sidebox/wiki/Installation)
+[Home](https://github.com/WildcardSearch/Advanced-Sidebox/wiki)
 
 [Addons](https://github.com/WildcardSearch/Advanced-Sidebox/wiki/Addons)
 
