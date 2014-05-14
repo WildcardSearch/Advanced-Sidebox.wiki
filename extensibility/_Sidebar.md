@@ -1,3 +1,5 @@
+[Home](https://github.com/WildcardSearch/Advanced-Sidebox/wiki)
+
 [The Basics](https://github.com/WildcardSearch/Advanced-Sidebox/wiki/Extensibility-Basics)
 
 [Using Settings](https://github.com/WildcardSearch/Advanced-Sidebox/wiki/Extensibility-Settings)
