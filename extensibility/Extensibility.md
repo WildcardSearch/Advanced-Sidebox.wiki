@@ -1,3 +1,5 @@
+![ASB Logo](wiki/images/asb_logo_320.png)
+
 There are two different types of side boxes: those with custom static HTML (termed custom boxes) and those with content produced by an addon module. ASB comes with several default modules that each produce content in a different way. An important part of this project for me is extensibility, so from the very beginning this plugin has been developed with extension in mind.
 
 The default modules can be removed from the plugin to illustrate the point that ASB is really a side box content delivery system and the addons are much like plugins that each allow admin to accomplish different things.

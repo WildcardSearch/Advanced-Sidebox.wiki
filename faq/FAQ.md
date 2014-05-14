@@ -1,3 +1,5 @@
+![ASB Logo](wiki/images/asb_logo_320.png)
+
 ##Frequently Asked Questions
 
 ###I've just installed the plugin but my forum looks the same (no sidebars).
