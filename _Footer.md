@@ -1,1 +1,1 @@
-[MyBB Release Thread](http://community.mybb.com/thread-131633.html)
+[MyBB Release Thread](https://community.mybb.com/thread-205046.html)
