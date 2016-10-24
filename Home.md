@@ -43,7 +43,7 @@ I make no guarantees of support but I will always try.
 
 ### Bugs/Issues
 
-Please report any problems found here, in the [MyBB Release Thread](http://community.mybb.com/thread-131633.html) or in a new thread on [MyBB Community Forums](http://www.mybb.com). Although I will answer questions at my own forum, I prefer not to.
+Please report any problems found here, in the [MyBB Release Thread](https://community.mybb.com/thread-205046.html) or in a new thread on [MyBB Community Forums](https://community.mybb.com/forum-72.html). Although I will answer questions at my own forum, I prefer not to.
 
 ### Make Advanced Sidebox Better!
 
