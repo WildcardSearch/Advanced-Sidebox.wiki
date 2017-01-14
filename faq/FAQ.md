@@ -10,6 +10,7 @@ When ASB is initially installed, no changes are made to your forum's look and fe
 ###Side boxes are showing up everywhere but showthread
 ###Side boxes are showing up everywhere but portal
 ###Side boxes are showing up everywhere but one theme
+###Side boxes are in the wrong place
 
 The cool thing about MyBB is that you can customize all of the HTML to your preferences. Unfortunately, this also means that when you have custom themes, ASB may need a little help to perform template edits on affected pages.
 
