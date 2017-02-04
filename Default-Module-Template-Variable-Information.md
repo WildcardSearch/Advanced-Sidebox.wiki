@@ -1,3 +1,5 @@
+Each module will have access to global variables in their current state. I won't attempt to map those here, nor is this anywhere close to a complete list. The intent here is to list relevant variables to be used for customization.
+
 ## Latest Threads
 
 Relevant globals: `$thread`
