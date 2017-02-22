@@ -1,18 +1,18 @@
 ![ASB Logo](wiki/images/asb_logo_320.png)
 
-This plugin makes managing forum side boxes much easier. It is even [extensible](https://github.com/WildcardSearch/Advanced-Sidebox/wiki/Extensibility) so that other developers can create single file modules that automatically integrate (without using hooks).
+Advanced Sidebox is *the* solution for side boxes with MyBB forum software. It is powerful, allowing the admin to create side boxes on almost any forum page with the click of a mouse. It is versatile, with built-in definitions for most of the main pages and the ability to create definitions for new pages. It is even [extensible](https://github.com/WildcardSearch/Advanced-Sidebox/wiki/Extensibility) so that other developers can create single file modules that automatically integrate, upgrade, and install.
 
 ## History
 
-I started using Nayar's plugin in 2010, but it didn't quite satisfy me. I felt that it was too hard to customize, lacked power and the interface was clunky. This plugin is the product of a modular approach to the concept of altering templates from the cache to produce forum side boxes.
+In 2010, I started Rant Central, a forum that I built with a horrendous red theme and about twelve members. New to MyBB, it took me a few months to discover Nayar's sidebox plugin. A couple other forums I visited has sidebars, so I was eager to get them up and running on my forum. Unfortunately, I felt that the original sidebox plugin was too hard to customize, lacked power and the interface was clunky. I began to edit the plugin source to include more features and spruce up the HTML output.
 
-Instead of one or two custom boxes, admin can create as many side boxes as desired with custom content on either side or both. In the old plugins I've tried, each side box is limited to on/off settings and most of the side box plugins don't even include templates so that admin can customize them.
+At the end of the edits, it was still limited to x amount of sideboxes. You had to choose right OR left, not both. You couldn't edit the templates without killing the portal page (where the original routines came from). So I started from scratch. This plugin is the product of a modular approach to the concept of altering templates from the cache to produce forum side boxes.
 
-Instead of settings to control the side boxes globally, each side box has its own properties that can be controlled in the Configuration menu of ACP. The drag and drop interface makes adding and editing side boxes easy and the custom boxes simplify adding static HTML to your forum's sides.
+Instead of one or two custom boxes, admin can create as many side boxes as desired with custom content on either side or both. Instead of settings to control the side boxes globally, each side box has its own properties that can be controlled in the Configuration menu of ACP. The drag and drop interface makes adding and editing side boxes easy and the custom boxes simplify adding static HTML to your forum's sides.
 
 ## Features
 
-![GitHub Logo](wiki/images/ss_ACP_2.gif)
+![ASB Main ACP Page](wiki/images/ss_ACP_2.gif)
 
 
 * create an unlimited amount of side boxes
