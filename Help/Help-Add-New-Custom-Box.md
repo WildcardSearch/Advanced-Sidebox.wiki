@@ -1,6 +1,6 @@
 ![ASB Logo](images/asb_logo_320.png)
 
-# Add a New Custom Box
+# Help: Add a New Custom Box
 
 This document is designed to explain the concepts of creating new custom box types with ASB.
 
@@ -40,7 +40,7 @@ This document is designed to explain the concepts of creating new custom box typ
 	<li>
 		Enter the desired description here. (optional)<br /><br />
 	</li>
-	</li>
+	<li>
 		By default the custom box will be wrapped in a table with expanders and the default MyBB table style. Uncheck the box to display only the contents in the textarea.<br /><br />
 	</li>
 	<li>

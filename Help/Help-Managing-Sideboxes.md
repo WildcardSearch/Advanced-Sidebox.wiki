@@ -1,6 +1,6 @@
 ![ASB Logo](images/asb_logo_320.png)
 
-# Managing Side Boxes
+# Help: Managing Side Boxes
 
 This document is designed to explain the concepts of creating, editing, and deleting side boxes with ASB.
 

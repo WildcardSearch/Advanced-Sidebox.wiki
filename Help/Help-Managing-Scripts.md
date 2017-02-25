@@ -1,6 +1,6 @@
 ![ASB Logo](images/asb_logo_320.png)
 
-# Managing Scripts
+# Help: Managing Scripts
 
 This document is designed to explain the concepts of creating, viewing, editing, activating, deactivating, and deleting script definitions with ASB.
 
@@ -27,7 +27,7 @@ This document is designed to explain the concepts of creating, viewing, editing,
 	<li>
 		Add New Script tab.<br /><br />
 		This tab allows admin to create new custom script definitions.<br /><br />
-		For more information see:<br /><br />
+		For more information see: <a href="Help-Add-New-Script-Definition">Help: Add a New Script Definition</a><br /><br />
 	</li>
 	<li>
 		Manage Modules tab.<br /><br />

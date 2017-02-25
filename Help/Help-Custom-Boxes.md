@@ -1,6 +1,6 @@
 ![ASB Logo](images/asb_logo_320.png)
 
-# Custom Boxes
+# Help: Custom Boxes
 
 This document is designed to explain the concepts of creating, editing, and deleting custom box types with ASB.
 
