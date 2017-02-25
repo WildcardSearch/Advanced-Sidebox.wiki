@@ -50,7 +50,7 @@ This document is designed to explain the concepts of creating, editing, and dele
 				<img src="images/help_managing_sideboxes_ss3.png" alt="Screen Shot 2" title="Screen Shot 2" /><br /><br />
 				<ol>
 					<li>
-						These header rows represent the `usergroups`' `gid`. Hovering the mouse pointer over and column will display the user group's title.
+						These header rows represent the usergroups' gid. Hovering the mouse pointer over and column will display the user group's title.
 					</li>
 					<li>
 						These header rows represent the various pages (script definitions). Hovering the mouse pointer over and any truncated page title will display the complete title.
@@ -69,7 +69,7 @@ This document is designed to explain the concepts of creating, editing, and dele
 		</ol>
 	<li>
 		Trash can. Drag side box representations over the trash can and drop them to delete those boxes.<br /><br />
-	<li>
+	</li>
 	<li>
 		Script filter.<br /><br />
 		Select an active script from the list and submit, and the page will be reloaded, showing only the side boxes visible on the chosen script. This serves to aid in side box design.<br /><br />
