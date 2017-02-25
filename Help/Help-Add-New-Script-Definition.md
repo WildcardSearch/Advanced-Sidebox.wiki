@@ -35,50 +35,50 @@ This document is designed to explain the concepts of creating new script definit
 		For more information see:<br /><br />
 	</li>
 	<li>
-		<img src="images/help_add_new_script_definition_ss2.png" alt="Script Info" title="Script Info" /><br /><br />
+		Script Definition Information<br /><br />
 		<ol>
 			<li>
-				<img src="images/help_add_new_script_definition_ss3.png" alt="Title" title="Title" /><br /><br />
+				<img src="images/help_add_new_script_definition_ss2.png" alt="Title" title="Title" /><br /><br />
 				Enter the desired title here.<br /><br />
 			</li>
 			<li>
-				<img src="images/help_add_new_script_definition_ss4.png" alt="Filename" title="Filename" /><br /><br />
+				<img src="images/help_add_new_script_definition_ss3.png" alt="Filename" title="Filename" /><br /><br />
 				Enter the filename of the script to display sideboxes on.<br /><br />
 			</li>
 			<li>
-				<img src="images/help_add_new_script_definition_ss5.png" alt="Action" title="Action" /><br /><br />
+				<img src="images/help_add_new_script_definition_ss4.png" alt="Action" title="Action" /><br /><br />
 				Enter the page action for this page that will determine whether or not to display side boxes here.<br /><br />
 			</li>
 			<li>
-				<img src="images/help_add_new_script_definition_ss6.png" alt="Page" title="Page" /><br /><br />
+				<img src="images/help_add_new_script_definition_ss5.png" alt="Page" title="Page" /><br /><br />
 				Enter the page key for this page that will determine whether or not to display side boxes here.<br /><br />
 			</li>
 			<li>
-				<img src="images/help_add_new_script_definition_ss7.png" alt="Left Width" title="Left Width" /><br /><br />
+				<img src="images/help_add_new_script_definition_ss6.png" alt="Left Width" title="Left Width" /><br /><br />
 				Enter the width of the left column for side boxes on this page.<br /><br />
 			</li>
 			<li>
-				<img src="images/help_add_new_script_definition_ss8.png" alt="Right Width" title="Right Width" /><br /><br />
+				<img src="images/help_add_new_script_definition_ss7.png" alt="Right Width" title="Right Width" /><br /><br />
 				Enter the width of the right column for side boxes on this page.<br /><br />
 			</li>
 			<li>
-				<img src="images/help_add_new_script_definition_ss9.png" alt="Output To Variables" title="Output To Variables" /><br /><br />
+				<img src="images/help_add_new_script_definition_ss8.png" alt="Output To Variables" title="Output To Variables" /><br /><br />
 				Set this option to YES to forego template cache editing and output the sidebox content to the variables $asb_left and $asb_right.<br /><br />
 			</li>
 			<li>
-				<img src="images/help_add_new_script_definition_ss10.png" alt="Template" title="Template" /><br /><br />
+				<img src="images/help_add_new_script_definition_ss9.png" alt="Template" title="Template" /><br /><br />
 				Enter the name of the template to edit for this page.<br /><br />
 			</li>
 			<li>
-				<img src="images/help_add_new_script_definition_ss11.png" alt="Hook" title="Hook" /><br /><br />
+				<img src="images/help_add_new_script_definition_ss10.png" alt="Hook" title="Hook" /><br /><br />
 				Enter the hook to use for this page.<br /><br />
 			</li>
 			<li>
-				<img src="images/help_add_new_script_definition_ss12.png" alt="Header Search Text" title="Header Search Text" /><br /><br />
+				<img src="images/help_add_new_script_definition_ss11.png" alt="Header Search Text" title="Header Search Text" /><br /><br />
 				Enter the text to search for in this template.<br /><br />
 			</li>
 			<li>
-				<img src="images/help_add_new_script_definition_ss13.png" alt="Footer Search Text" title="Footer Search Text" /><br /><br />
+				<img src="images/help_add_new_script_definition_ss12.png" alt="Footer Search Text" title="Footer Search Text" /><br /><br />
 				Enter the text to search for in this template.<br /><br />
 			</li>
 			<li>
