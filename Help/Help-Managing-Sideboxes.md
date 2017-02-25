@@ -54,7 +54,7 @@ This document is designed to explain the concepts of creating, editing, and dele
       2. These header rows represent the various pages (script definitions). Hovering the mouse pointer over and any truncated page title will display the complete title.
       3. Themes for which this side box will not display are shown using strikeout.
       4. Themes for which this side box will display are shown normally.
-
+   
    2. The side box edit icon. Click to display a modal prompting the user for settings and confirmation to update the side box.
 
 9. Trash can. Drag side box representations over the trash can and drop them to delete those boxes.
