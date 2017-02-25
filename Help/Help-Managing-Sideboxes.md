@@ -43,11 +43,11 @@ This document is designed to explain the concepts of creating, editing, and dele
 	<li>
 		Right column sidebox list.<br /><br />
 		This column is a representation of the side boxes in use forum-wide. The side box representations can be dragged to the right or left to change their position, can be edited to change their properties, and can be dragged into the trash can in order to delete them.<br /><br />
-		![ASB Logo](images/help_managing_sideboxes_ss2.png)<br /><br />
+		<img src="images/help_managing_sideboxes_ss2.png" alt="Screen Shot 2" title="Screen Shot 2" /><br /><br />
 		<ol>
 			<li>
 				This is the side box visibility icon. Hovering the mouse pointer over this icon will display a chart with information about which users can see the side box, which pages the side box will display on, and which themes the side box will display on.<br /><br />
-				![ASB Logo](images/help_managing_sideboxes_ss3.png)<br /><br />
+				<img src="images/help_managing_sideboxes_ss3.png" alt="Screen Shot 2" title="Screen Shot 2" /><br /><br />
 				<ol>
 					<li>
 						These header rows represent the `usergroups`' `gid`. Hovering the mouse pointer over and column will display the user group's title.
