@@ -29,9 +29,9 @@ Instead of one or two custom boxes, admin can create as many side boxes as desir
 
 ## Resources
 
-[FAQ (Frequently Asked Questions)](https://github.com/WildcardSearch/Advanced-Sidebox/wiki/FAQ)
+[Help Pages](https://github.com/WildcardSearch/Advanced-Sidebox/wiki/Help)
 
-[Installation](https://github.com/WildcardSearch/Advanced-Sidebox/wiki/Installation)
+[FAQ (Frequently Asked Questions)](https://github.com/WildcardSearch/Advanced-Sidebox/wiki/FAQ)
 
 Learn about extending Advanced Sidebox here: [Extensibility](https://github.com/WildcardSearch/Advanced-Sidebox/wiki/Extensibility)
 
