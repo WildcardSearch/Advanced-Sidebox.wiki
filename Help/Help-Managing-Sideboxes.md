@@ -10,17 +10,19 @@ This document is designed to explain the concepts of creating, editing, and dele
 
 <ol>
 	<li>
-		The main tab. You are here.<br /><br />
+		<strong>You are here.</strong><br /><br />
+		The Manage Sideboxes tab.<br /><br />
+		Allows the admin to create, view, edit, and delete side boxes from the forum.<br /><br />
 	</li>
 	<li>
 		Custom Boxes tab.<br /><br />
 		This tab allows admin to create, view, edit, and delete custom static side boxes.<br /><br />
-		For more information see:<br /><br />
+		For more information see: <a href="Help-Custom-Boxes">Help: Custom Boxes</a><br /><br />
 	</li>
 	<li>
 		Manage Scripts tab.<br /><br />
 		This tab allows admin to create, view, edit, and delete script display definitions. These are used to customize how the plugins inserts the sidebar HTML.<br /><br />
-		For more information see:<br /><br />
+		For more information see: <a href="Help-Managing-Scripts">Help: Managing Scripts</a><br /><br />
 	</li>
 	<li>
 		Manage Modules tab.<br /><br />
@@ -50,10 +52,10 @@ This document is designed to explain the concepts of creating, editing, and dele
 				<img src="images/help_managing_sideboxes_ss3.png" alt="Screen Shot 2" title="Screen Shot 2" /><br /><br />
 				<ol>
 					<li>
-						These header rows represent the usergroups' gid. Hovering the mouse pointer over and column will display the user group's title.
+						These header rows represent the usergroups' gid. Hovering the mouse pointer over any column will display the user group's title.
 					</li>
 					<li>
-						These header rows represent the various pages (script definitions). Hovering the mouse pointer over and any truncated page title will display the complete title.
+						These header rows represent the various pages (script definitions). Hovering the mouse pointer over any truncated page title will display the complete title.
 					</li>
 					<li>
 						Themes for which this side box will not display are shown using strikeout.
@@ -61,7 +63,7 @@ This document is designed to explain the concepts of creating, editing, and dele
 					<li>
 						Themes for which this side box will display are shown normally.
 					</li>
-				</ol><br /><br />
+				</ol><br />
 			</li>
 			<li>
 				The side box edit icon. Click to display a modal prompting the user for settings and confirmation to update the side box.<br /><br />
