@@ -32,7 +32,7 @@ This document is designed to explain the concepts of creating, viewing, editing,
 	<li>
 		Manage Modules tab.<br /><br />
 		This tab allows admin to view, and delete currently installed content modules.<br /><br />
-		For more information see:<br /><br />
+		For more information see: <a href="Help-Managing-Modules">Help: Managing Modules</a><br /><br />
 	</li>
 	<li>
 		Add New Script Definition link.<br /><br />

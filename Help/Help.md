@@ -12,4 +12,6 @@ This is the default landing page for help and support for using Advanced Sidebox
 
 [Help: Managing Scripts](https://github.com/WildcardSearch/Advanced-Sidebox/wiki/Help-Managing-Scripts)
 
+[Help: Managing Modules](https://github.com/WildcardSearch/Advanced-Sidebox/wiki/Help-Managing-Modules)
+
 [in progress]
