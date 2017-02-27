@@ -9,3 +9,5 @@
 [Help: Custom Boxes](https://github.com/WildcardSearch/Advanced-Sidebox/wiki/Help-Custom-Boxes)
 
 [Help: Managing Scripts](https://github.com/WildcardSearch/Advanced-Sidebox/wiki/Help-Managing-Scripts)
+
+[Help: Managing Modules](https://github.com/WildcardSearch/Advanced-Sidebox/wiki/Help-Managing-Modules)
