@@ -32,7 +32,6 @@ This document is designed to explain the concepts of creating, editing, and dele
 	<li>
 		Module list.<br /><br />
 		This column is in essence, a tool box. These items represent the various default and third-party addon content modules that can be used to create new side boxes for the forum pages. Drag the module representation over one of the columns and drop it and a modal window will prompt the user for side box settings and confirmation to create the new box, which will be visible to the appropriate users and on the appropriate pages immediately upon submission.<br /><br />
-		For more information see:<br /><br />
 	</li>
 	<li>
 		Custom box list.<br /><br />
@@ -67,6 +66,7 @@ This document is designed to explain the concepts of creating, editing, and dele
 			</li>
 			<li>
 				The side box edit icon. Click to display a modal prompting the user for settings and confirmation to update the side box.<br /><br />
+				For more information see: <a href="Help-Add-New-Side-Box">Help: Add a New Side Box</a><br /><br />
 			</li>
 		</ol>
 	<li>
