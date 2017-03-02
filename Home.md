@@ -12,7 +12,7 @@ Instead of one or two custom boxes, admin can create as many side boxes as desir
 
 ## Features
 
-![ASB Main ACP Page](wiki/images/ss_ACP_2.gif)
+![ASB Main ACP Page](wiki/images/acp_manage_sideboxes.gif)
 
 
 * create an unlimited amount of side boxes
