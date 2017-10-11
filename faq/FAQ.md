@@ -28,7 +28,7 @@ Two: `$mybb` and `$lang` are available in custom side boxes. Earlier on more wer
 
 ## Are there any more side box types?
 
-Yes. [Tanweth](https://github.com/Tanweth) has create two as of this edit and they are both hosted on GitHub, the MyBB mods site and in our list of modules (that we hope will soon contain more mods).
+Yes. As of this edit there are three third party addon modules and one plugin that integrates with ASB. They are all hosted on GitHub, the MyBB mods site, and in our list of modules (that we hope will soon contain more mods).
 
 A list will be maintained here of all available modules: [Addons](https://github.com/WildcardSearch/Advanced-Sidebox/wiki/Addons)
 

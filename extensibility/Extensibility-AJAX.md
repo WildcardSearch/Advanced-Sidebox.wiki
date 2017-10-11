@@ -2,11 +2,11 @@
 
 This document is designed to explain the concepts of enabling AJAX refresh in an Advanced Sidebox addon module. For further details, view the entire list of extensibility documents: [Extensibility Docs](https://github.com/WildcardSearch/Advanced-Sidebox/wiki/Extensibility)
 
-##Using AJAX Refresh
+## Using AJAX Refresh
 
 ASB is constructed so that modules only need to provide a few basic parts of the actual AJAX routines. To make your module AJAX-ready, you won't need to worry about the JS side of things at all. In fact, in all of the default modules, I've created an intermediary function that produces the content and is shared by both the `_build_template()` function and the `_xmlhttp()` function.
 
-###Enabling AJAX Refresh
+### Enabling AJAX Refresh
 
 In your module's `_info()` function, add the `xmlhttp` setting with a value of (bool) true:
 
@@ -24,11 +24,11 @@ function asb_example_info()
 }
 ```
 
-###Creating the XMLHTTP Function
+### Creating the XMLHTTP Function
 
 The `_xmlhttp()` function is much like the `_build_template()` function. It receives its arguments in the same way, but it receives a slightly different set of info and rather than `eval()`ing the output, it needs to return it.
 
-###The Benefits of An Intermediary Function
+### The Benefits of An Intermediary Function
 
 The `_build_template()` function and the `_xmlhttp()` function both need the same information, one must `eval()` the data so that ASB can access it globally and display it; the other must be return to an AJAX routine which will validate and display it. So, it makes good sense to create a function to build the add-on module's content and then simple call it from both functions:
 
@@ -62,7 +62,7 @@ function asb_example_get_content()
 }
 ```
 
-###The XMLHTTP Arguments
+### The XMLHTTP Arguments
 
 The `$args` variable is an array the translate to these variables:
 
@@ -70,7 +70,7 @@ The `$args` variable is an array the translate to these variables:
 * `$dateline` - (string) - the UNIX date stamp when the side box was last updated or checked for an update
 * `$width` - (int) - side box columns (left/right) can have different widths so this value is provided to better size content based on the different value. The appropriate value for the side box's position will be passed
 
-###The XMLHTTP Settings
+### The XMLHTTP Settings
 
 The final requirement of an AJAX-ready module is that is has a setting to adjust the refresh rate-- if that setting doesn't exist or is set to 0 by admin (or by default) then refresh will not occur. In the `_info()` function, add a setting for XMLHTTP like this:
 
@@ -107,7 +107,7 @@ function asb_example_info()
 
 It is important to note both that we must globalize `$lang` and load the `asb_addon` language pack and also that the `asb_xmlhttp_on_title` and `asb_xmlhttp_on_description` language variables are shared by all AJAX-ready modules-- so no need to recreate them and everything can remain consistent.
 
-###The Return Value
+### The Return Value
 
 As I've mentioned, the `_xmlhttp()` function returns the contents of the side box, but if there is no content, the module should return `nochange` as its value to signal that nothing needs to be updated.
 

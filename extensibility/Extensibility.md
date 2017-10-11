@@ -4,7 +4,7 @@ There are two different types of side boxes: those with custom static HTML (term
 
 The default modules can be removed from the plugin to illustrate the point that ASB is really a side box content delivery system and the addons are much like plugins that each allow admin to accomplish different things.
 
-##Base Name
+## Base Name
 
 Each addon module has a unique alphanumeric key that ASB uses to identify it. For the purposes of this and all other extensibility documents, `example` will be used as the base name. Module authors should strive to create unique identifiers of their own. I do not want to share mine.
 

@@ -2,7 +2,7 @@
 
 This document is designed to explain the concepts of using settings with an Advanced Sidebox addon module. For further details, view the entire list of extensibility documents: [Extensibility Docs](https://github.com/WildcardSearch/Advanced-Sidebox/wiki/Extensibility)
 
-##Using Settings
+## Using Settings
 
 Define a setting in the `_info()` function of your module and the value admin stores for that setting will be available in your module by accessing `$args['settings']['setting_name']` (where `setting_name` is the name you supplied when defining the setting in the `_info()` function)
 
