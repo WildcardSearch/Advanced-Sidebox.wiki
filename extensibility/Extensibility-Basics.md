@@ -122,3 +122,7 @@ if (!defined("IN_ASB") ||
 ```
 
 For a simple example of the basics, look here: [Simple Module Example](https://github.com/Advanced-Sidebox/Examples/blob/master/Upload/inc/plugins/asb/modules/simple_example.php)
+
+## Next Topic
+
+[Using Settings](https://github.com/WildcardSearch/Advanced-Sidebox/wiki/Extensibility-Settings)

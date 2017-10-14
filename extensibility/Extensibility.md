@@ -10,4 +10,8 @@ Each addon module has a unique alphanumeric key that ASB uses to identify it. Fo
 
 <hr />
 
-Because of the length of this document, I am attempting to break it up into smaller sections in order to make it easier to digest. (see side bar)
+Because of the length of this document, I am attempting to break it up into smaller sections in order to make it easier to digest.
+
+## First Topic
+
+[The Basics](https://github.com/WildcardSearch/Advanced-Sidebox/wiki/Extensibility-Basics)

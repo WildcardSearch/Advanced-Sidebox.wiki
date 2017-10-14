@@ -40,3 +40,7 @@ function asb_example_build_template($args)
 The above module would use the setting text entered by admin as the side box content. Not very useful but just for illustration.
 
 For a slightly more polished version, look here: [Simple Setting Example](https://github.com/Advanced-Sidebox/Examples/blob/master/Upload/inc/plugins/asb/modules/setting_example.php)
+
+## Next Topic
+
+[Using Templates](https://github.com/WildcardSearch/Advanced-Sidebox/wiki/Extensibility-Templates)

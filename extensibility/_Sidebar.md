@@ -8,4 +8,10 @@
 
 [Using AJAX Refresh](https://github.com/WildcardSearch/Advanced-Sidebox/wiki/Extensibility-AJAX)
 
+[Using External JavaScript](https://github.com/WildcardSearch/Advanced-Sidebox/wiki/Extensibility-JavaScript)
+
+[Using Settings Peekers](https://github.com/WildcardSearch/Advanced-Sidebox/wiki/Extensibility-Peekers)
+
+[Serializing Settings](https://github.com/WildcardSearch/Advanced-Sidebox/wiki/Extensibility-Serialization)
+
 [ASB Example Modules](https://github.com/Advanced-Sidebox/Examples)
