@@ -14,11 +14,8 @@ In your module's `_info()` function, add the `xmlhttp` setting with a value of (
 function asb_example_info()
 {
 	return array(
-		"title" => 'Your Title Here',
-		"description" => 'A description here',
-		"version" =>	'1',
-		"compatibility" => '2.1',
-		"wrap_content" => true,
+		"title" => 'XMLHTTP Example',
+		[...]
 		"xmlhttp" => true
 	);
 }
@@ -85,12 +82,8 @@ function asb_example_info()
 	}
 
 	return array(
-		"title" => 'Your Title Here',
-		"description" => 'A description here',
-		"version" =>	'1',
-		"compatibility" => '2.1',
-		"wrap_content" => true,
-		"xmlhttp" => true,
+		"title" => 'XMLHTTP Example',
+		[...]
 		"settings" => array(
 			"xmlhttp_on" => array(
 				"sid" => "NULL",

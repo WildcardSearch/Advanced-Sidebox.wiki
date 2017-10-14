@@ -10,11 +10,8 @@ Define a setting in the `_info()` function of your module and the value admin st
 function asb_example_info()
 {
 	return array(
-		"title" => 'Your Title Here',
-		"description" => 'A description here',
-		"version" =>	'1',
-		"compatibility" => '2.1',
-		"wrap_content" => true,
+		"title" => 'Settings Example',
+		[...]
 		"settings" => array(
 			"setting_name" => array(
 				"sid" => "NULL",

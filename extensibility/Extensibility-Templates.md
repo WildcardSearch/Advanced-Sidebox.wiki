@@ -12,11 +12,8 @@ To use templates, simply define them in your module's `_info()` function and the
 function asb_example_info()
 {
 	return array(
-		"title" => 'Your Title Here',
-		"description" => 'A description here',
-		"version" =>	'1',
-		"compatibility" => '2.1',
-		"wrap_content" => true,
+		"title" => 'Template Example',
+		[...]
 		"templates" => array(
 			array(
 				"title" => 'asb_template_name',
