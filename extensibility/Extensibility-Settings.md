@@ -19,8 +19,8 @@ function asb_example_info()
 				"title" => 'Setting Name',
 				"description" => 'setting description',
 				"optionscode" => "text",
-				"value" => 'default value'
-			)
+				"value" => 'default value',
+			),
 		)
 	);
 }

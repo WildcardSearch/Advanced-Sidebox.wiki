@@ -92,8 +92,8 @@ function asb_example_info()
 				"description" => $lang->asb_xmlhttp_on_description,
 				"optionscode" => "text",
 				"value" => '0'
-			)
-		)
+			),
+		),
 	);
 }
 ```

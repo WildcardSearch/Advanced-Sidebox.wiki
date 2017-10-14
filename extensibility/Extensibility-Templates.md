@@ -18,14 +18,10 @@ function asb_example_info()
 			array(
 				"title" => 'asb_template_name',
 				"template" => <<<EOF
-				<tr>
-				<td class="trow1">Some content.</td>
-				</tr>
-				<tr>
-				<td class="trow2">{\$a_variable}</td>
-				</tr>
+				<tr><td class="trow1">Some content.</td></tr>
+				<tr><td class="trow2">{\$a_variable}</td></tr>
 EOF
-			)
+			),
 		)
 	);
 }
