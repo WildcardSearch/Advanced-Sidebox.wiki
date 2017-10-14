@@ -46,8 +46,7 @@ function asb_example_xmlhttp($args)
 	extract($args);
 
 	$content = asb_example_get_content();
-	if($content)
-	{
+	if ($content) {
 		return $content;
 	}
 	return 'nochange';
