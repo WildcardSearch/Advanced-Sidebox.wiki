@@ -110,4 +110,4 @@ For a working version, look here: [AJAX Example](https://github.com/Advanced-Sid
 
 ## Next Topic
 
-[Using JavaScript Refresh](https://github.com/WildcardSearch/Advanced-Sidebox/wiki/Extensibility-JavaScript)
+[Using JavaScript](https://github.com/WildcardSearch/Advanced-Sidebox/wiki/Extensibility-JavaScript)
