@@ -43,7 +43,7 @@ This document is designed to explain the concepts of creating, viewing, editing,
 		Script Info table.<br /><br />
 		This table displays the saved script definitions with title, description, and an options menu which allows editing, deleting, and exporting of the script definition.<br /><br />
 	</li>
-	</li>
+	<li>
 		Import Table<br /><br />
 		This table allows admin to import script definitions that have been previously exported by any version of this plugin.<br /><br />
 	</li>

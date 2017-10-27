@@ -1,6 +1,6 @@
 ![ASB Logo](images/asb_logo_320.png)
 
-This document is designed to explain the concepts of the settings of an Advanced Sidebox addon module. For further details, view the entire list of extensibility documents: [Extensibility Docs](https://github.com/WildcardSearch/Advanced-Sidebox/wiki/Extensibility)
+This document is designed to explain the concepts of serializing the settings of an Advanced Sidebox addon module. For further details, view the entire list of extensibility documents: [Extensibility Docs](https://github.com/WildcardSearch/Advanced-Sidebox/wiki/Extensibility)
 
 ## Serialization
 
