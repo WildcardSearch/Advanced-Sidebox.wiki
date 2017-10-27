@@ -38,6 +38,10 @@ function asb_example_build_template($args)
 
 The above example is a very simple picture of what templates can do. For a slightly clearer picture, look here: [Simple Template Example](https://github.com/Advanced-Sidebox/Examples/blob/master/Upload/inc/plugins/asb/modules/template_example.php)
 
+**It is important to note that when developing addon modules, you must increment the version of the module in order for template changes to take effect.** When in a testing environment, take note of the current version, increment it according to your versioning system, and each time you make an edit, increment it again. Each time ASB encounters a module with a cached version that is lower than the current version, all templates and settings will be updated.
+
+When moving to the release phase. Reset the version number to one point past the original version or leave it incremented-- whichever you prefer.
+
 ## Next Topic
 
 [Using AJAX Refresh](https://github.com/WildcardSearch/Advanced-Sidebox/wiki/Extensibility-AJAX)
