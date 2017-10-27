@@ -56,7 +56,7 @@ The first is is the `$`. Since the template HTML is evaluated by PHP when it is 
 	<td>{\$mybb->user['username']}</td>
 ```
 
-Even unintentional usage of the `$` character will result in errored HTML output. For example, `<span>Hi $money man!</span>` becomes, ``<span>Hi  man!</span>` when evaluated by PHP unless of course the variable `$money` is defined. In that case, if it is a printable value, that value will be insert in the place of the `$money` variable.
+Even unintentional usage of the `$` character will result in errored HTML output. For example, `<span>Hi $money man!</span>` becomes, `<span>Hi  man!</span>` when evaluated by PHP unless of course the variable `$money` is defined. In that case, if it is a printable value, that value will be insert in the place of the `$money` variable.
 
 ### Single Quotes
 
