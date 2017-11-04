@@ -2,13 +2,37 @@
 
 # Help: Installation
 
-## ASB 2.0
+## ASB 3.x
 
 ### Installation
 
 1. Copy all the files to the root directory of your forum. The directories are already structured for you.
 2. Install & Activate Advanced Sidebox in ACP and configure the settings for the plugin.
 3. You must add *at least one sidebox* for anything to display on your forum at all.
+
+### Removal
+
+Uninstall in ACP and remove all files.
+
+* inc/admin/jscripts/asb/ <-- delete entire directory and all subdirectories
+* inc/admin/styles/default/asb/ <-- delete entire directory and all subdirectories
+* inc/languages/asb.lang.php
+* inc/languages/asb_addon.lang.php
+* inc/languages/admin/asb.lang.php
+* inc/languages/admin/asb_addon.lang.php
+* inc/plugins/asb.php
+* inc/plugins/asb/ <-- delete entire directory and all subdirectories
+* jscripts/asb/ <-- delete entire directory and all subdirectories
+
+### Upgrade
+
+If you are upgrading from ASB 1.x, you will need to uninstall that version first, if you are upgrading from 2.x to a later version, follow the instructions below:
+
+1. Deactivate in ACP
+2. Overwrite the existing files
+3. Activate in ACP
+
+## ASB 2.x
 
 ### Removal
 
@@ -36,13 +60,13 @@ Uninstall in ACP and remove all files.
 
 ### Upgrade
 
-If you are using ASB 1 series, you will need to uninstall that version first, if you are upgrading from 2.0 to a later version, follow the instructions below:
+If you are upgrading from ASB 1.x, you will need to uninstall that version first, if you are upgrading from 2.x to a later version, follow the instructions below:
 
 1. Deactivate in ACP
 2. Overwrite the existing files
 3. Activate in ACP
 
-## ASB 1.0
+## ASB 1.x
 
 ### Removal
 
@@ -54,9 +78,3 @@ If the automatic removal fails, this is the list of files for ASB 1.0 that can b
 * inc/plugins/adv_sidebox.php
 * inc/plugins/adv_sidebox/ <-- delete entire directory and all subdirectories
 * inc/jscripts/adv_sidebox.js
-
-### Upgrade
-
-1. Deactivate in ACP
-2. Overwrite the existing files
-3. Activate in ACP
