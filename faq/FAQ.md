@@ -22,6 +22,12 @@ Formerly, the width of side box columns was controlled by a global setting, but 
 
 Go to ACP -> Configuration -> Advanced Sidebox -> Manage Scripts [tab] -> [script title link] and change the width left and right settings and save.
 
+## Why does the ACP look weird for one theme
+
+ASB installs images and CSS for all of the ACP themes that are installed on the forum **at the time of install**. This is meant to make installation easier on you, but when you install new themes, you will need to manually copy the files.
+
+[Using ASB With a New Theme](https://github.com/WildcardSearch/Advanced-Sidebox/wiki/Using-ASB-With-A-New-Theme)
+
 ## Can I use PHP variables in custom boxes
 
 Two: `$mybb` and `$lang` are available in custom side boxes. Earlier on more were available but a change of scope caused that to change. We are currently looking to restore the ability to use a wider selection of globals.
