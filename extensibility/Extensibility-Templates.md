@@ -6,7 +6,7 @@ This document is designed to explain the concepts of using templates with an Adv
 
 Templates are essential to making your module more versatile for admins. The templates defined by your plugin are created in the Advanced Sidebox template group tracked for each theme and will allow each user to customize your side box's output for their needs.
 
-To use templates, simply define them in your module's `_info()` function and then use them in the `_build_template()` function to defined content:
+To use templates, simply define them in your module's `_info()` function and then use them in the `_get_content()` function to defined content:
 
 ```php
 function asb_example_info()
