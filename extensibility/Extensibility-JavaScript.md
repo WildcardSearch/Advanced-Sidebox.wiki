@@ -10,9 +10,9 @@ In order to use external JavaScript on pages on which your module's side boxes d
 function asb_javascript_example_info()
 {
 	return array(
-		"title" => 'Javascript Example',
+		'title' => 'Javascript Example',
 		[...]
-		"scripts" => array(
+		'scripts' => array(
 			'javascript_example',
 		),
 	);

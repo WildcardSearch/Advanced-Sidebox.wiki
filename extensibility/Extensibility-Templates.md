@@ -12,27 +12,28 @@ To use templates, simply define them in your module's `_info()` function and the
 function asb_example_info()
 {
 	return array(
-		"title" => 'Template Example',
+		'title' => 'Template Example',
 		[...]
-		"templates" => array(
-			array(
-				"title" => 'asb_template_name',
-				"template" => <<<EOF
-				<tr><td class="trow1">Some content.</td></tr>
-				<tr><td class="trow2">{\$a_variable}</td></tr>
-EOF
+		'installData' => array(
+			'templates' => array(
+				array(
+					'title' => 'asb_example_template_name',
+					'template' => <<<EOF
+					<div class="trow1">Some content.</div>
+					<div class="trow2">{\$aVariable}</div>
+	EOF
+				),
 			),
-		)
+		),
 	);
 }
 
-function asb_example_build_template($args)
+function asb_example_get_content($settings)
 {
-	extract($args);
-	global $$template_var, $templates;
-	$a_variable = 'some value';
-	eval("\$" . $template_var . " = \"" . $templates->get('asb_template_name') . "\";");
-	return true;
+	global $templates;
+	$aVariable = 'some value';
+	eval("\$content = \"{$templates->get('asb_example_template_name')}\";");
+	return $content;
 }
 ```
 
@@ -43,9 +44,7 @@ The above example is a very simple picture of what templates can do. For a sligh
 When using templates in ASB modules, it is necessary to escape a couple characters in the HTML. For instance, the following HTML markup would need to be escaped in order for the module to correctly install and use the template.
 
 ```html
-<tr>
-	<td>{$mybb->user['username']}</td>
-</tr>
+	<div class="trow1">{$mybb->user['username']}</div>
 ```
 
 ### Variables
@@ -53,24 +52,22 @@ When using templates in ASB modules, it is necessary to escape a couple characte
 The first is is the `$`. Since the template HTML is evaluated by PHP when it is returned to the calling function, it is necessary to escape all `$` characters that preceded a string of word characters with a `\` (backslash) because, if not, PHP will insert the value of that variable, if it exists, into the HTML string instead of waiting until the appropriate time to evaluate the variable.
 
 ```html
-	<td>{\$mybb->user['username']}</td>
+	<div>{\$mybb->user['username']}</div>
 ```
 
-Even unintentional usage of the `$` character will result in errored HTML output. For example, `<span>Hi $money man!</span>` becomes, `<span>Hi  man!</span>` when evaluated by PHP unless of course the variable `$money` is defined. In that case, if it is a printable value, that value will be insert in the place of the `$money` variable.
+Even unintentional usage of the `$` character will result in errored HTML output. For example, `<span>Hi $money man!</span>` becomes, `<span>Hi  man!</span>` when evaluated by PHP unless of course the variable `$money` is defined. In that case, if it is a printable value, that value will be inserted in the place of the `$money` variable.
 
 ### Single Quotes
 
 And also, since the template will be stored in the database, all `'` (single quote) characters must be escaped with a `\` (backslash) as well.
 
 ```html
-	<td>{\$mybb->user[\'username\']}</td>
+	<div>{\$mybb->user[\'username\']}</div>
 ```
 
 ## Updating Module Templates
 
-**It is important to note that when developing addon modules, you must increment the version of the module in order for template changes to take effect.** When in a testing environment, take note of the current version, increment it according to your versioning system, and each time you make an edit, increment it again. Each time ASB encounters a module with a cached version that is lower than the current version, all templates and settings will be updated.
-
-When moving to the release phase. Reset the version number to one point past the original version or leave it incremented-- whichever you prefer.
+**It is important to note that when developing addon modules, you must increment the version of the module in order for template changes to take effect.** When in a testing environment, set the `debugMode` property of your module to `true`, to update templates for every change.
 
 ## Next Topic
 

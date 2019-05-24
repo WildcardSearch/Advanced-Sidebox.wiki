@@ -4,33 +4,29 @@ This document is designed to explain the concepts of using settings with an Adva
 
 ## Using Settings
 
-Define a setting in the `_info()` function of your module and the value admin stores for that setting will be available in your module by accessing `$args['settings']['setting_name']` (where `setting_name` is the name you supplied when defining the setting in the `_info()` function)
+Define a setting in the `_info()` function of your module and the value admin stores for that setting will be available in your module by accessing `$settings['setting_name']` (where `setting_name` is the name you supplied when defining the setting in the `_info()` function)
 
 ```php
 function asb_example_info()
 {
 	return array(
-		"title" => 'Settings Example',
+		'title' => 'Settings Example',
 		[...]
-		"settings" => array(
-			"setting_name" => array(
-				"sid" => "NULL",
-				"name" => "setting_name",
-				"title" => 'Setting Name',
-				"description" => 'setting description',
-				"optionscode" => "text",
-				"value" => 'default value',
+		'settings' => array(
+			'setting_name' => array(
+				'name' => 'setting_name',
+				'title' => 'Setting Name',
+				'description' => 'setting description',
+				'optionscode' => "text",
+				'value' => 'default value',
 			),
-		)
+		),
 	);
 }
 
-function asb_example_build_template($args)
+function asb_example_get_content($settings)
 {
-	extract($args);
-	global $$template_var;
-	$$template_var = $settings['setting_name'];
-	return true;
+	return $settings['setting_name'];
 }
 ```
 
