@@ -46,7 +46,7 @@ function asb_example_info()
 * `description` - (string) - is used in the module manager info
 * `settings` - (array) an array of MyBB standard ACP setting definitions
 * `installData` - (array) an array of components to install for the module, including templates and settings
-* `xmlhttp` - (bool) true to add the ability of AJAX refresh to the module (requires `_xmlhttp()` function)
+* `xmlhttp` - (bool) true to add the ability of AJAX refresh to the module
 * `removedTemplates` - (array) - for module upgrades that remove previously used templates, an array of the template names
 * `author` - (string) - module developer
 * `author_site` - (string) - author website
