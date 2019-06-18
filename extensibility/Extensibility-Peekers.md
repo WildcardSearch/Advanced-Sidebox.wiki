@@ -8,7 +8,7 @@ Peekers are a convention used in the MyBB ACP to control the visibility of one o
 
 ## Using Peekers
 
-In order to allow developers to output peeker JavaScript, the API has been extended with the `settings_load` function was added
+In order to allow developers to output peeker JavaScript, the API has been extended with the `settings_load` function
 
 ```php
 function asb_peeker_example_settings_load()
