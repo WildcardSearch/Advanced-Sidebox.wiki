@@ -6,7 +6,7 @@ This document is designed to explain the concepts of serializing the settings of
 
 Multiple select elements used in MyBB settings (which ASB settings are based on) require serialization to be stored correctly.
 
-In order to allow developers to validate settings before they are saved, the API has been extended with the `settings_save` function was added
+In order to allow developers to validate settings before they are saved, the API has been extended with the `settings_save` function
 
 ```php
 function asb_serialization_example_settings_save($settings)
